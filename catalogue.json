@@ -2,5 +2,24 @@
  "format": 1,
  "release": "1.1.0",
  "base": "https://raw.githubusercontent.com/listenupaudio/famous-sounds-updates/main/files/",
- "items": []
+ "items": [
+  {
+   "id": "Leads/4 Raws - Lead",
+   "rev": 1,
+   "src": "463d40579c8453127d2088fd8de11d01aef898afa4edb184761f1ff66b8a816b",
+   "pack": {
+    "url": "Leads-4-Raws-Lead.r1.fspack",
+    "sha256": "4fe4dbf8bb9704db65ffbaa0689fdeb968aed1fc5553650c406c92a14afbc402",
+    "size": 13414268
+   },
+   "presets": [
+    {
+     "path": "Leads/4 Raws - Lead.json",
+     "url": "Leads-4-Raws-Lead.r1/Leads/4%20Raws%20-%20Lead.json",
+     "sha256": "55e36582d8a2dc9d17e369ce7447eb06d02e38e7b45fdafa69d432d153905ee0",
+     "size": 49055
+    }
+   ]
+  }
+ ]
 }
