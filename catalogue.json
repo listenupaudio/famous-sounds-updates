@@ -4,6 +4,42 @@
  "base": "https://raw.githubusercontent.com/listenupaudio/famous-sounds-updates/main/files/",
  "items": [
   {
+   "id": "Bass/Passionfruit - Bass",
+   "rev": 1,
+   "src": "22be5911919d3706d80902a0b7d7b7a5c0c796302ffd53c99858d0c181600ee3",
+   "pack": {
+    "url": "Bass-Passionfruit-Bass.r1.fspack",
+    "sha256": "dde1b07494e8ae83cd7f5f5266ea74f995c1eb82eef8ab638385bb38e043df2d",
+    "size": 10019340
+   },
+   "presets": [
+    {
+     "path": "Bass/Passionfruit - Bass.json",
+     "url": "Bass-Passionfruit-Bass.r1/Bass/Passionfruit%20-%20Bass.json",
+     "sha256": "bf66521d4eea82664b8323944bf7d7edac2174ca0aa2a9bde409e5dda47656be",
+     "size": 49088
+    }
+   ]
+  },
+  {
+   "id": "Keys/Passionfruit - Piano",
+   "rev": 1,
+   "src": "dd1cea20b7e1869c7872622fd1498a16583980fffe2f38412ce851ce2643b6f2",
+   "pack": {
+    "url": "Keys-Passionfruit-Piano.r1.fspack",
+    "sha256": "4ce74a262a48a8180042b81dadad0effacc380fa0665e34d107f28e318041ac1",
+    "size": 92201613
+   },
+   "presets": [
+    {
+     "path": "Keys/Passionfruit - Piano.json",
+     "url": "Keys-Passionfruit-Piano.r1/Keys/Passionfruit%20-%20Piano.json",
+     "sha256": "539dc065fb25fb56fea03701e38285c1282773ca21e3dedefba222176061cf3c",
+     "size": 49067
+    }
+   ]
+  },
+  {
    "id": "Leads/4 Raws - Lead",
    "rev": 1,
    "src": "463d40579c8453127d2088fd8de11d01aef898afa4edb184761f1ff66b8a816b",
@@ -18,6 +54,24 @@
      "url": "Leads-4-Raws-Lead.r1/Leads/4%20Raws%20-%20Lead.json",
      "sha256": "55e36582d8a2dc9d17e369ce7447eb06d02e38e7b45fdafa69d432d153905ee0",
      "size": 49055
+    }
+   ]
+  },
+  {
+   "id": "Pads/Passionfruit - Pad",
+   "rev": 1,
+   "src": "94662163df442107fa140942c750b217119f7ddb447432dcd083dc0b3f51c071",
+   "pack": {
+    "url": "Pads-Passionfruit-Pad.r1.fspack",
+    "sha256": "a766367af6f5e6913b45b8ea743032e1e9392f981307c7088b46e8fc1abc5699",
+    "size": 41599460
+   },
+   "presets": [
+    {
+     "path": "Pads/Passionfruit - Pad.json",
+     "url": "Pads-Passionfruit-Pad.r1/Pads/Passionfruit%20-%20Pad.json",
+     "sha256": "cfcae94c3c79952ad17b107119dd1360379133c50884196b7039db671890394f",
+     "size": 49063
     }
    ]
   }
