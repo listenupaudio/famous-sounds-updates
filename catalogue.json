@@ -4,6 +4,24 @@
  "base": "https://raw.githubusercontent.com/listenupaudio/famous-sounds-updates/main/files/",
  "items": [
   {
+   "id": "Bass/Flower In A Hurricane - Bass",
+   "rev": 1,
+   "src": "69b425f7ed4eaf3001d7fe509895393176b985a5e5470a7367fd3e2473f5addc",
+   "pack": {
+    "url": "Bass-Flower-In-A-Hurricane-Bass.r1.fspack",
+    "sha256": "33a89ac23aa705f130b88209991dfab7ceea7dbf3ad867b91783a8cc8897d8c7",
+    "size": 39168220
+   },
+   "presets": [
+    {
+     "path": "Bass/Flower In A Hurricane - Bass.json",
+     "url": "Bass-Flower-In-A-Hurricane-Bass.r1/Bass/Flower%20In%20A%20Hurricane%20-%20Bass.json",
+     "sha256": "a5f07db1969473431a8b0154e51ddd529cfa1295cef8ad6cd5b553b6bde99d8d",
+     "size": 49129
+    }
+   ]
+  },
+  {
    "id": "Bass/Passionfruit - Bass",
    "rev": 1,
    "src": "22be5911919d3706d80902a0b7d7b7a5c0c796302ffd53c99858d0c181600ee3",
@@ -18,6 +36,42 @@
      "url": "Bass-Passionfruit-Bass.r1/Bass/Passionfruit%20-%20Bass.json",
      "sha256": "bf66521d4eea82664b8323944bf7d7edac2174ca0aa2a9bde409e5dda47656be",
      "size": 49088
+    }
+   ]
+  },
+  {
+   "id": "Guitars/Flower In A Hurricane - Guitar Riff",
+   "rev": 1,
+   "src": "eee0f9655ac8359a1efbacedd5d05e1a03f8243170cae9d4b8aaa79ca4e95cc0",
+   "pack": {
+    "url": "Guitars-Flower-In-A-Hurricane-Guitar-Riff.r1.fspack",
+    "sha256": "b7c1ffdf1643924abb794d8bbada912b0d75ebea88fa47a24966aabf73e08221",
+    "size": 61454891
+   },
+   "presets": [
+    {
+     "path": "Guitars/Flower In A Hurricane - Guitar Riff.json",
+     "url": "Guitars-Flower-In-A-Hurricane-Guitar-Riff.r1/Guitars/Flower%20In%20A%20Hurricane%20-%20Guitar%20Riff.json",
+     "sha256": "2ba3e95ff4fe04a2ea84830d8505a17208ae9a5b3eeef9cbe642e409b8abd79d",
+     "size": 49120
+    }
+   ]
+  },
+  {
+   "id": "Keys/Flower In A Hurricane - Chorus Keys",
+   "rev": 1,
+   "src": "6d3c66b54ad47227c0f432cf53e4ffff22db3b535c021f697d42c5e25692eb9e",
+   "pack": {
+    "url": "Keys-Flower-In-A-Hurricane-Chorus-Keys.r1.fspack",
+    "sha256": "3107305679732cabac782d1bffe0f3b784223305906d6a77b28fef047e6265d7",
+    "size": 13762287
+   },
+   "presets": [
+    {
+     "path": "Keys/Flower In A Hurricane - Chorus Keys.json",
+     "url": "Keys-Flower-In-A-Hurricane-Chorus-Keys.r1/Keys/Flower%20In%20A%20Hurricane%20-%20Chorus%20Keys.json",
+     "sha256": "0e64b8c011a666814743078c5ced5e9b9da53e95052d2ac8a191738f2e62617a",
+     "size": 49126
     }
    ]
   },
