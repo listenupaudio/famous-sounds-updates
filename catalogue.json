@@ -4,6 +4,136 @@
  "base": "https://raw.githubusercontent.com/listenupaudio/famous-sounds-updates/main/files/",
  "items": [
   {
+   "id": "Arps/Me N My Kup - Sine Arp",
+   "rev": 1,
+   "src": "133242f721a82900a1465f2908449425fd3f3908b14ae861c4020ac6d25915aa",
+   "presets": [
+    {
+     "path": "Arps/Me N My Kup - Arp.json",
+     "url": "Arps-Me-N-My-Kup-Sine-Arp.r1/Arps/Me%20N%20My%20Kup%20-%20Arp.json",
+     "sha256": "264bba5dc0c9f5fd513b3887e5d309b9518ab4f853b1a5713481db59f6236d49",
+     "size": 49086
+    }
+   ]
+  },
+  {
+   "id": "Arps/Nameless - Nameless Arp Synth",
+   "rev": 1,
+   "src": "70596a22b139fa6ccb649abff969fd805273534c3fd95ab6b779c93da48a4790",
+   "presets": [
+    {
+     "path": "Arps/Nameless - Arp.json",
+     "url": "Arps-Nameless-Nameless-Arp-Synth.r1/Arps/Nameless%20-%20Arp.json",
+     "sha256": "39232f6cb5c2f2123d484dc2052e9525e7fdb44ff1799b4a7b499d0c48062a44",
+     "size": 49095
+    }
+   ]
+  },
+  {
+   "id": "Arps/Paranoid - Saw Arp",
+   "rev": 1,
+   "src": "583ac48ea494c9e5c5fcbe60cbde7771c39c0f08a90d2c6e0e8ec1d58f88ae4e",
+   "presets": [
+    {
+     "path": "Arps/Paranoid - Arp 1.json",
+     "url": "Arps-Paranoid-Saw-Arp.r1/Arps/Paranoid%20-%20Arp%201.json",
+     "sha256": "46e936e75e55fa82ac3432485892d6649cb682d45b07a0847f85a4a584286bd9",
+     "size": 49077
+    }
+   ]
+  },
+  {
+   "id": "Arps/Paranoid - Triangle Arp",
+   "rev": 1,
+   "src": "2b3f141c10587cd919c429f7a65ad4f5c636a088ecd3630f51e6c598eb17f6ef",
+   "presets": [
+    {
+     "path": "Arps/Paranoid - Arp 2.json",
+     "url": "Arps-Paranoid-Triangle-Arp.r1/Arps/Paranoid%20-%20Arp%202.json",
+     "sha256": "696c2fee107aa13fd1831604d6b7681a5b0343254f3b16bc7ada714b5cfc899b",
+     "size": 49087
+    }
+   ]
+  },
+  {
+   "id": "Bass/CELEBRATION - BS Hyper Stratum",
+   "rev": 1,
+   "src": "2c86ea852ae4fbc46635beba75baa70f9fe993e03c31ffa2ea4710d07aa25889",
+   "presets": [
+    {
+     "path": "Bass/CELEBRATION - BASS 1.json",
+     "url": "Bass-CELEBRATION-BS-Hyper-Stratum.r1/Bass/CELEBRATION%20-%20BASS%201.json",
+     "sha256": "2f39c49888664f5f9cd4804445eeef080ab71abb35a36bb0fb8ba2f5c49c4481",
+     "size": 49129
+    }
+   ]
+  },
+  {
+   "id": "Bass/CELEBRATION - BS Rust Reese",
+   "rev": 1,
+   "src": "d315c9fd5ecc849197884df51594aa8e1419dfb6f7782116575cb4737c09ad9c",
+   "presets": [
+    {
+     "path": "Bass/CELEBRATION - BASS REESE.json",
+     "url": "Bass-CELEBRATION-BS-Rust-Reese.r1/Bass/CELEBRATION%20-%20BASS%20REESE.json",
+     "sha256": "734306333b5305dcb94415866d7a808e4981c10492a0434420c75fc21fc58353",
+     "size": 49130
+    }
+   ]
+  },
+  {
+   "id": "Bass/CELEBRATION - BS Stratum",
+   "rev": 1,
+   "src": "e0256fc3b337249f8b0bc2b785c7c2b800a32d7a9922c17632c9f559276901b1",
+   "presets": [
+    {
+     "path": "Bass/CELEBRATION - BASS 2.json",
+     "url": "Bass-CELEBRATION-BS-Stratum.r1/Bass/CELEBRATION%20-%20BASS%202.json",
+     "sha256": "2ea25fd93bc2a6951915324f6a1a1237a8870141ffb8c33462c6ae008720a49c",
+     "size": 49117
+    }
+   ]
+  },
+  {
+   "id": "Bass/Come N Go - Bass Synth",
+   "rev": 1,
+   "src": "678a13eb09d1c3353c4e9bc7ceec0824693f0efe396ead3ef30568f9516eb9ac",
+   "presets": [
+    {
+     "path": "Bass/Come N Go - Bass.json",
+     "url": "Bass-Come-N-Go-Bass-Synth.r1/Bass/Come%20N%20Go%20-%20Bass.json",
+     "sha256": "1936457feee0d87c528c2c6899f3926d4e3167ce99fbbe50c6c5bcb5c91feb65",
+     "size": 49102
+    }
+   ]
+  },
+  {
+   "id": "Bass/Cry For Me - Bass",
+   "rev": 1,
+   "src": "803160f8682cdecc87a963abb2645bae817484570c8676404dbba82c96d3d0d8",
+   "presets": [
+    {
+     "path": "Bass/Cry For Me - Bass.json",
+     "url": "Bass-Cry-For-Me-Bass.r1/Bass/Cry%20For%20Me%20-%20Bass.json",
+     "sha256": "554efc4feb3decabcb23b80a0384842b03d326ebe1c0474e117fbd1600f27c39",
+     "size": 49099
+    }
+   ]
+  },
+  {
+   "id": "Bass/Dia Delicia - Dia Delicia Bass",
+   "rev": 1,
+   "src": "f2828add7a31ca98a280c09001b8d0fb2b812d8a107c7191a92040f49fd26e02",
+   "presets": [
+    {
+     "path": "Bass/Dia Delicia - Bass.json",
+     "url": "Bass-Dia-Delicia-Dia-Delicia-Bass.r1/Bass/Dia%20Delicia%20-%20Bass.json",
+     "sha256": "3b9c95fcbaf641498bfd59ea2621809ebcb9bce6b333d9ebf2b142a3f869b13b",
+     "size": 49122
+    }
+   ]
+  },
+  {
    "id": "Bass/Flower In A Hurricane - Bass",
    "rev": 1,
    "src": "69b425f7ed4eaf3001d7fe509895393176b985a5e5470a7367fd3e2473f5addc",
@@ -18,6 +148,115 @@
      "url": "Bass-Flower-In-A-Hurricane-Bass.r1/Bass/Flower%20In%20A%20Hurricane%20-%20Bass.json",
      "sha256": "a5f07db1969473431a8b0154e51ddd529cfa1295cef8ad6cd5b553b6bde99d8d",
      "size": 49129
+    }
+   ]
+  },
+  {
+   "id": "Bass/Gimme More - Bass",
+   "rev": 1,
+   "src": "50b2c2788333cd55e24e245a2d12a2cd2c22a265598defe8f20d8cf6b6534e40",
+   "pack": {
+    "url": "Bass-Gimme-More-Bass.r1.fspack",
+    "sha256": "26e207e6096c013c8b71af091e1bba1a232c574b80c20ff0ff9422ba7422ceb6",
+    "size": 45588291
+   },
+   "presets": [
+    {
+     "path": "Bass/Gimme More - Bass.json",
+     "url": "Bass-Gimme-More-Bass.r1/Bass/Gimme%20More%20-%20Bass.json",
+     "sha256": "617283dd6baddb950aa322548d352365e585f94b8339a8fe6b3235ae546fcf4a",
+     "size": 49078
+    }
+   ]
+  },
+  {
+   "id": "Bass/Good For You - Bass",
+   "rev": 1,
+   "src": "6e80c3f44306cd9d349620c47be885e10214573df9f4842e37d643765644b146",
+   "presets": [
+    {
+     "path": "Bass/Good For You - Bass.json",
+     "url": "Bass-Good-For-You-Bass.r1/Bass/Good%20For%20You%20-%20Bass.json",
+     "sha256": "ee81d4013eadc2432490926e0350e8bd0c2972c0607892baa09786741a31eb5a",
+     "size": 49109
+    }
+   ]
+  },
+  {
+   "id": "Bass/It's Me - BS Acid Shot",
+   "rev": 1,
+   "src": "9e2ee7631338c243b6803828170c545d9d27afc101210288cde91fd8e97fc444",
+   "presets": [
+    {
+     "path": "Bass/It's Me - BASS 1.json",
+     "url": "Bass-It-s-Me-BS-Acid-Shot.r1/Bass/It%27s%20Me%20-%20BASS%201.json",
+     "sha256": "beee6bfca981e4a729a293409263872e95da5f6ce54215013014f176f59be83c",
+     "size": 49103
+    }
+   ]
+  },
+  {
+   "id": "Bass/It's Me - BS Iron Hit",
+   "rev": 1,
+   "src": "0bc6ce41ba02c1462801a58568d221bf021ff44958d9281470df33dbf3335a79",
+   "presets": [
+    {
+     "path": "Bass/It's Me - BASS 2.json",
+     "url": "Bass-It-s-Me-BS-Iron-Hit.r1/Bass/It%27s%20Me%20-%20BASS%202.json",
+     "sha256": "50cee6815a04dcd9b9a76cdef9627ad2840e75dd22478fba7fc1d3d0583bfa6c",
+     "size": 49101
+    }
+   ]
+  },
+  {
+   "id": "Bass/It's Me - BS Loyal Slap",
+   "rev": 1,
+   "src": "bddfabed735744000844e554cc267eb903e3f52fed972874a75b5395a929054e",
+   "presets": [
+    {
+     "path": "Bass/It's Me - BASS SLAP.json",
+     "url": "Bass-It-s-Me-BS-Loyal-Slap.r1/Bass/It%27s%20Me%20-%20BASS%20SLAP.json",
+     "sha256": "26b1e567c89109df65712079561c8dd46652a6ec141247ac9ae9a917bbb05891",
+     "size": 49108
+    }
+   ]
+  },
+  {
+   "id": "Bass/It's Me - BS Rift",
+   "rev": 1,
+   "src": "9dda7943394b6c87ae6915582b6c8fa7feeadf37ee701289c0b9923679781172",
+   "presets": [
+    {
+     "path": "Bass/It's Me - BASS 3.json",
+     "url": "Bass-It-s-Me-BS-Rift.r1/Bass/It%27s%20Me%20-%20BASS%203.json",
+     "sha256": "104a495ef49dd4708f805fc6a34f2bfea46b9c9dfa8d5c90ce71d191f6885304",
+     "size": 49093
+    }
+   ]
+  },
+  {
+   "id": "Bass/It's Me - BS Your Bias",
+   "rev": 1,
+   "src": "18f6544fefdc3c7c0094d6b278cc04122712ec608c1836f9d7375539e2c603e5",
+   "presets": [
+    {
+     "path": "Bass/It's Me - BASS 4.json",
+     "url": "Bass-It-s-Me-BS-Your-Bias.r1/Bass/It%27s%20Me%20-%20BASS%204.json",
+     "sha256": "0a45cfe3c4bdce66d10b28fd70349254fcd653eb30d94fa2a2d4c406a89eb156",
+     "size": 49103
+    }
+   ]
+  },
+  {
+   "id": "Bass/KIDS - Bass",
+   "rev": 1,
+   "src": "26c7a1bab3cab0d63b26b67283fe918e427f8874a7ae383b037535e2d0a77a0f",
+   "presets": [
+    {
+     "path": "Bass/KIDS - Bass.json",
+     "url": "Bass-KIDS-Bass.r1/Bass/KIDS%20-%20Bass.json",
+     "sha256": "1f5e21f6a84edcac382afda57193e43e351b529acab94e2f68aafe1f0a1e2746",
+     "size": 49075
     }
    ]
   },
@@ -40,6 +279,461 @@
    ]
   },
   {
+   "id": "Bass/SLAY - Bass",
+   "rev": 1,
+   "src": "3aa2da041c85c219b9d730c20dcd2ce0dc4722ff900414a309a6d9bab8ae9b38",
+   "presets": [
+    {
+     "path": "Bass/SLAY - Bass.json",
+     "url": "Bass-SLAY-Bass.r1/Bass/SLAY%20-%20Bass.json",
+     "sha256": "4207c07abf8fef39a26b50dba25e530f22ef3e39c2ef6478eb02cff75f47e7d4",
+     "size": 49079
+    }
+   ]
+  },
+  {
+   "id": "Bass/SUGAR HONEY ICE TEA - BS Electric",
+   "rev": 1,
+   "src": "68d33a589e2b057d4f4acba081147a8f8110fdc81f0a76a65c246d6c9fe915de",
+   "presets": [
+    {
+     "path": "Bass/SUGAR HONEY ICE TEA - BASS 1.json",
+     "url": "Bass-SUGAR-HONEY-ICE-TEA-BS-Electric.r1/Bass/SUGAR%20HONEY%20ICE%20TEA%20-%20BASS%201.json",
+     "sha256": "3fc8e740140e441eccf66608c913aaba8e6eec107bf33f8afaed80cc002a9f61",
+     "size": 49143
+    }
+   ]
+  },
+  {
+   "id": "Bass/SUGAR HONEY ICE TEA - BS Fluzzer",
+   "rev": 1,
+   "src": "b3af53c014b583f98fffaa08ead15fa0b4089c024ee770586192864d57f494ad",
+   "presets": [
+    {
+     "path": "Bass/SUGAR HONEY ICE TEA - BASS 2.json",
+     "url": "Bass-SUGAR-HONEY-ICE-TEA-BS-Fluzzer.r1/Bass/SUGAR%20HONEY%20ICE%20TEA%20-%20BASS%202.json",
+     "sha256": "330d68160f403b86c469facb752088d727e1779b862642d92dca2b85fc29e543",
+     "size": 49141
+    }
+   ]
+  },
+  {
+   "id": "Bass/SUGAR HONEY ICE TEA - BS Hard 808",
+   "rev": 1,
+   "src": "e397732f9dbc58ee7a586b71e2945d42db4e6559f249a062da0dde27f05b6b1d",
+   "presets": [
+    {
+     "path": "Bass/SUGAR HONEY ICE TEA - BASS 808.json",
+     "url": "Bass-SUGAR-HONEY-ICE-TEA-BS-Hard-808.r1/Bass/SUGAR%20HONEY%20ICE%20TEA%20-%20BASS%20808.json",
+     "sha256": "3d6699fd0008a791340500b690a3e6bec5742d9090ed182665170c0d7659a353",
+     "size": 49145
+    }
+   ]
+  },
+  {
+   "id": "Bass/Shibuya - Lead Low",
+   "rev": 1,
+   "src": "d2f859b118fca71f9be51c743241bfc091acab508893466616c8757a0109bcbe",
+   "presets": [
+    {
+     "path": "Bass/Shibuya - Bass.json",
+     "url": "Bass-Shibuya-Lead-Low.r1/Bass/Shibuya%20-%20Bass.json",
+     "sha256": "dd501348333ed0777b37b459b205070f99469667099508e5e1793f9f58fc239a",
+     "size": 49110
+    }
+   ]
+  },
+  {
+   "id": "Bass/Ya Hit - Bass",
+   "rev": 1,
+   "src": "8d3a5f45034bdba606483faf6da3a15330144034bbfcb9f458f0552f04d3ffee",
+   "presets": [
+    {
+     "path": "Bass/Ya Hit - Bass.json",
+     "url": "Bass-Ya-Hit-Bass.r1/Bass/Ya%20Hit%20-%20Bass.json",
+     "sha256": "a7ee104629a0fc382c0d7949ad11c646ccac45bf7fa0ab5bf39a19893889996e",
+     "size": 49083
+    }
+   ]
+  },
+  {
+   "id": "Bass/You're Under Arrest - BS Control",
+   "rev": 1,
+   "src": "24c2a29d721badc1dc57b29d80b485f4d7c15d6435608a6f0702dc88dbded3c5",
+   "presets": [
+    {
+     "path": "Bass/You're Under Arrest - BASS 1.json",
+     "url": "Bass-You-re-Under-Arrest-BS-Control.r1/Bass/You%27re%20Under%20Arrest%20-%20BASS%201.json",
+     "sha256": "6387dbd1f01a5c8e89a6fd5bbb837c035add8d6a2022a94c1cb5163c0d799e50",
+     "size": 49135
+    }
+   ]
+  },
+  {
+   "id": "Bass/You're Under Arrest - BS Crank",
+   "rev": 1,
+   "src": "d4f6f3eda79966ab4d7e9679e2311e6bf138b1fda2f3d1be7526a5513b66909c",
+   "presets": [
+    {
+     "path": "Bass/You're Under Arrest - BASS 2.json",
+     "url": "Bass-You-re-Under-Arrest-BS-Crank.r1/Bass/You%27re%20Under%20Arrest%20-%20BASS%202.json",
+     "sha256": "777638b6d05941ee8252658c154238b7b55d17e4d6e867f6eb0e350921f728f5",
+     "size": 49131
+    }
+   ]
+  },
+  {
+   "id": "Bass/You're Under Arrest - BS Crime Layer",
+   "rev": 1,
+   "src": "55d77a7b18224c6cea3fadb05e7b2f5af306cbcf0d887ef93a3cebb09a6be782",
+   "presets": [
+    {
+     "path": "Bass/You're Under Arrest - BASS 3.json",
+     "url": "Bass-You-re-Under-Arrest-BS-Crime-Layer.r1/Bass/You%27re%20Under%20Arrest%20-%20BASS%203.json",
+     "sha256": "0b8f838bec35503ccdb1a39cfb5d7fb7002e3ac1056e30087b2dbd45a244ff06",
+     "size": 49143
+    }
+   ]
+  },
+  {
+   "id": "Bass/You're Under Arrest - BS Solid Reese",
+   "rev": 1,
+   "src": "d9f459b9ea204cf917d46961d517f5566ac9cf6172169c60a1c35275f84fb293",
+   "presets": [
+    {
+     "path": "Bass/You're Under Arrest - BASS REESE.json",
+     "url": "Bass-You-re-Under-Arrest-BS-Solid-Reese.r1/Bass/You%27re%20Under%20Arrest%20-%20BASS%20REESE.json",
+     "sha256": "08c24b2e458376dc8f395ad18b1c0ab6e29eaf9b7bc3608fa4cb1861f1bc20ae",
+     "size": 49150
+    }
+   ]
+  },
+  {
+   "id": "Bells/Burn - Bell",
+   "rev": 1,
+   "src": "63563a7a50c1ac74abd8bda079edd72af9039befcaeeb82e6f68f230326e1bfa",
+   "presets": [
+    {
+     "path": "Bells/Burn - Bell.json",
+     "url": "Bells-Burn-Bell.r1/Bells/Burn%20-%20Bell.json",
+     "sha256": "ff97997001db6bdf7e52100943b34ffbed7fe3ceedeb9be8100d9f114d5618f1",
+     "size": 49058
+    }
+   ]
+  },
+  {
+   "id": "Bells/Diamondz and roses bell",
+   "rev": 1,
+   "src": "e9567cac4e8fbe5caaa3363e9981dca5e89e145c431b0a4896ab30b7bbe5dd94",
+   "presets": [
+    {
+     "path": "Bells/Diamondz and roses - Bell.json",
+     "url": "Bells-Diamondz-and-roses-bell.r1/Bells/Diamondz%20and%20roses%20-%20Bell.json",
+     "sha256": "f7f9510d2c34fa7e3fdd804023d9fea4d6fbdb72a31fd452074c0de975006917",
+     "size": 49095
+    }
+   ]
+  },
+  {
+   "id": "Bells/Drunk N Nasty Bell",
+   "rev": 1,
+   "src": "29b4e6291e70dd5b0b9a04ae32bce7c1fbc178fc26e92a9d5b57405e5c483551",
+   "presets": [
+    {
+     "path": "Bells/Drunk N Nasty - Bell.json",
+     "url": "Bells-Drunk-N-Nasty-Bell.r1/Bells/Drunk%20N%20Nasty%20-%20Bell.json",
+     "sha256": "b77d83b782675d6d31845f803cfc4da4c97e12899eb116c039ebadb736513581",
+     "size": 49085
+    }
+   ]
+  },
+  {
+   "id": "Bells/SLAY - Bell",
+   "rev": 1,
+   "src": "56a2a08affd28b71b187d258ec7caa43aeccb09ba4df26ab825b4020e794f696",
+   "presets": [
+    {
+     "path": "Bells/SLAY - Bell.json",
+     "url": "Bells-SLAY-Bell.r1/Bells/SLAY%20-%20Bell.json",
+     "sha256": "404884450a5ae433406b20f567886a7aa77551f048a59d64845a932a9b4518bf",
+     "size": 49057
+    }
+   ]
+  },
+  {
+   "id": "Brass/ETA - Horn",
+   "rev": 1,
+   "src": "dc457560ce0b6c4a29d506b5876b1a2509de6c679251ab2908120a63c0456cc1",
+   "presets": [
+    {
+     "path": "Brass/ETA - Horn.json",
+     "url": "Brass-ETA-Horn.r1/Brass/ETA%20-%20Horn.json",
+     "sha256": "58cc8efb0248c9547aeb66f7cab6e86a5c62b9c1b7614aef2017a712d89f9256",
+     "size": 49055
+    }
+   ]
+  },
+  {
+   "id": "Brass/IDGAF - Synth Brass One Shot",
+   "rev": 1,
+   "src": "926cd9f4b3e268131af300363af93b8978a8966784c2d78b74c9603193633df6",
+   "presets": [
+    {
+     "path": "Brass/IDGAF - Brass.json",
+     "url": "Brass-IDGAF-Synth-Brass-One-Shot.r1/Brass/IDGAF%20-%20Brass.json",
+     "sha256": "bf6cbf2d89f1484c02fb3d48c689e5ce5ededeb209b883131ac2445a09e36d75",
+     "size": 49091
+    }
+   ]
+  },
+  {
+   "id": "Brass/Solo - Horn",
+   "rev": 1,
+   "src": "dd3782e3b65dce342120783686a2f72f046e2b190b3ad0da498448a852e2e599",
+   "presets": [
+    {
+     "path": "Brass/Solo - Horn 1.json",
+     "url": "Brass-Solo-Horn.r1/Brass/Solo%20-%20Horn%201.json",
+     "sha256": "bc276e67c6687341ee318a18aef4ab475beb8a52d0e093e601e6ad98b932c8e6",
+     "size": 49058
+    }
+   ]
+  },
+  {
+   "id": "Brass/Solo - Solo Horn",
+   "rev": 1,
+   "src": "510dcf4de41fd0daac4fcd6c3be6002502f80c9ba6cbeea3426fb4b6d4c97ef6",
+   "presets": [
+    {
+     "path": "Brass/Solo - Horn 2.json",
+     "url": "Brass-Solo-Solo-Horn.r1/Brass/Solo%20-%20Horn%202.json",
+     "sha256": "f87de1590d30488cb6c5590edb84ab35d89c1cb35e2827702aa4c21c12df5da2",
+     "size": 49068
+    }
+   ]
+  },
+  {
+   "id": "Chords/Clima Lindo - Clima Lindo Synth Chords",
+   "rev": 1,
+   "src": "76c85906db761468f2f369fd85ddff259e876cb3ddf9b76d5172cdc4f96bed7a",
+   "presets": [
+    {
+     "path": "Chords/Clima Lindo - Chords.json",
+     "url": "Chords-Clima-Lindo-Clima-Lindo-Synth-Chords.r1/Chords/Clima%20Lindo%20-%20Chords.json",
+     "sha256": "2aed1fa3deb63fd5a3dc214787641922ad70b9ae0af40d3f9a175a038190f90e",
+     "size": 49121
+    }
+   ]
+  },
+  {
+   "id": "Chords/Montagem Alquimia - Montagem Alquimia Synth Chords",
+   "rev": 1,
+   "src": "b84033f4297b3247520dbf18b89010bf3c991762910d54ff6a1c8028e6e80c43",
+   "presets": [
+    {
+     "path": "Chords/Montagem Alquimia - Chords.json",
+     "url": "Chords-Montagem-Alquimia-Montagem-Alquimia-Synth-Chords.r1/Chords/Montagem%20Alquimia%20-%20Chords.json",
+     "sha256": "119a69fae1c65827bdbc5baacb47a66d727f516e2819b515595da862ead4ac65",
+     "size": 49153
+    }
+   ]
+  },
+  {
+   "id": "Chords/Noble - Chords",
+   "rev": 1,
+   "src": "af7ad984c171910157352048083eef5e38801b7fe12c041de94c8bf3f3c7b5b0",
+   "presets": [
+    {
+     "path": "Chords/Noble - Chords.json",
+     "url": "Chords-Noble-Chords.r1/Chords/Noble%20-%20Chords.json",
+     "sha256": "8bfc867ce2b7552b49a40abcdfc2ca313870876cb4dc6e0de40772545a417b5e",
+     "size": 49069
+    }
+   ]
+  },
+  {
+   "id": "Chords/On Tha Line - Synth Chords One Shot",
+   "rev": 1,
+   "src": "77e418be90570b19b50e855122715caf6c831aea7e17521cc381c5d0847facb9",
+   "presets": [
+    {
+     "path": "Chords/On Tha Line - Chords.json",
+     "url": "Chords-On-Tha-Line-Synth-Chords-One-Shot.r1/Chords/On%20Tha%20Line%20-%20Chords.json",
+     "sha256": "98ca554bd8a989da471255fae5fb21553dabd8cc5e7570d28fee2e707d85cb57",
+     "size": 49115
+    }
+   ]
+  },
+  {
+   "id": "Chords/Ran To Atlanta - Chords",
+   "rev": 1,
+   "src": "3fe0ed2e8907a41afaaeacf3445c4a35973f4a7231ab9414dce9df96c7f59cda",
+   "presets": [
+    {
+     "path": "Chords/Ran To Atlanta - Chords.json",
+     "url": "Chords-Ran-To-Atlanta-Chords.r1/Chords/Ran%20To%20Atlanta%20-%20Chords.json",
+     "sha256": "668fe481a32ad0f54f1b6e63cbdd508673e7a7f3dcb89a1739855633dab377b1",
+     "size": 49095
+    }
+   ]
+  },
+  {
+   "id": "Chords/Sorry Bout That - Synth Chords One Shot - C",
+   "rev": 1,
+   "src": "33ffb3d55c489fc283e0360e75643907f7c1f344ca200cdfb6f9db9d12560835",
+   "presets": [
+    {
+     "path": "Chords/Sorry Bout That - Chords.json",
+     "url": "Chords-Sorry-Bout-That-Synth-Chords-One-Shot-C.r1/Chords/Sorry%20Bout%20That%20-%20Chords.json",
+     "sha256": "62b4d19bf220c34ae286fc92d791cd025831b1c182d0d9aea800c850916df7e5",
+     "size": 49135
+    }
+   ]
+  },
+  {
+   "id": "Chords/Super Cell - Synth Chords One Shot",
+   "rev": 1,
+   "src": "d741d9cd11a8631e62cbd40296bfff5cca480f41e83e20ba2850990f2dfda472",
+   "presets": [
+    {
+     "path": "Chords/Super Cell - Chords.json",
+     "url": "Chords-Super-Cell-Synth-Chords-One-Shot.r1/Chords/Super%20Cell%20-%20Chords.json",
+     "sha256": "01442ddb26c1339751593a5a7871cbb0eda0aec0b46e2d6a1b0601808e65fe0c",
+     "size": 49120
+    }
+   ]
+  },
+  {
+   "id": "Chords/Swerved It - Synth Chords One Shot",
+   "rev": 1,
+   "src": "c678906a082fc9f8d08296881abbfa0e919c472946723019f7961c8b841865ec",
+   "presets": [
+    {
+     "path": "Chords/Swerved It - Chords.json",
+     "url": "Chords-Swerved-It-Synth-Chords-One-Shot.r1/Chords/Swerved%20It%20-%20Chords.json",
+     "sha256": "60691c1f8ccfe03baa9d352257de0b2e07d1cf847901ceaeffee3d2b67ea8618",
+     "size": 49112
+    }
+   ]
+  },
+  {
+   "id": "Chords/Ya Hit - Chords",
+   "rev": 1,
+   "src": "94b6028ad3c2001d54929bde75b3f75b05bb587d2ed9359b6b072614583d4c96",
+   "presets": [
+    {
+     "path": "Chords/Ya Hit - Chords.json",
+     "url": "Chords-Ya-Hit-Chords.r1/Chords/Ya%20Hit%20-%20Chords.json",
+     "sha256": "586db6df70ada98ac345714d46e76d436a7b43d00452edb203e2d06f0883716e",
+     "size": 49072
+    }
+   ]
+  },
+  {
+   "id": "FX/CELEBRATION - FX Deep Subdrop",
+   "rev": 1,
+   "src": "2cd5dbcf6097b84bbf0f38083ad2d6ccf90cd4209686c763689d447df881be3b",
+   "presets": [
+    {
+     "path": "FX/CELEBRATION - SUBDROP.json",
+     "url": "FX-CELEBRATION-FX-Deep-Subdrop.r1/FX/CELEBRATION%20-%20SUBDROP.json",
+     "sha256": "24dab0c8065a6609e3bf8727b54203fbf409a559ceb07dcdb1d88274d2d3beed",
+     "size": 49124
+    }
+   ]
+  },
+  {
+   "id": "FX/CELEBRATION - FX Flutter Sweep",
+   "rev": 1,
+   "src": "ae45b1e5a4e37679a06c81640cf4cdd64370672a4ad02aa1225e2a96479c91c6",
+   "presets": [
+    {
+     "path": "FX/CELEBRATION - FX.json",
+     "url": "FX-CELEBRATION-FX-Flutter-Sweep.r1/FX/CELEBRATION%20-%20FX.json",
+     "sha256": "e373004ebbcda7df8997ed2ead3666ae9e10b627095a54f7556c6119044abe76",
+     "size": 49098
+    }
+   ]
+  },
+  {
+   "id": "FX/It's Me - FX Deep Subdrop",
+   "rev": 1,
+   "src": "a1916643898567ad41063e5cafef8483f5ada5b90defc85563fa98fa459de6f8",
+   "presets": [
+    {
+     "path": "FX/It's Me - SUBDROP.json",
+     "url": "FX-It-s-Me-FX-Deep-Subdrop.r1/FX/It%27s%20Me%20-%20SUBDROP.json",
+     "sha256": "56621c12279d1f4946f0f41602685c6e74bcb3023b0d7373922ec756c41c6e98",
+     "size": 49106
+    }
+   ]
+  },
+  {
+   "id": "FX/You're Under Arrest - FX Simple Saw Riser",
+   "rev": 1,
+   "src": "861270e65d0efb063afce07391dc75d594b6b4e6edbe3075a2609300bd631bf7",
+   "presets": [
+    {
+     "path": "FX/You're Under Arrest - RISER.json",
+     "url": "FX-You-re-Under-Arrest-FX-Simple-Saw-Riser.r1/FX/You%27re%20Under%20Arrest%20-%20RISER.json",
+     "sha256": "dd699af90da867caea05496f90d4bfc44c914027fc780597d9046bb1ddabb3c5",
+     "size": 49125
+    }
+   ]
+  },
+  {
+   "id": "Flutes/Outwest - Flute",
+   "rev": 1,
+   "src": "ea8bc7b6bf0b3a29edc9e110daf7a9935e38e97c4ee7397518efd286500e2146",
+   "presets": [
+    {
+     "path": "Flutes/Outwest - Flute.json",
+     "url": "Flutes-Outwest-Flute.r1/Flutes/Outwest%20-%20Flute.json",
+     "sha256": "2745eb69195cc71db0591867837b2de6853c7dabe33d35c5648cc9cff565c457",
+     "size": 49072
+    }
+   ]
+  },
+  {
+   "id": "Flutes/Praise Da Lord - Flute",
+   "rev": 1,
+   "src": "36b0a3f3a4347b4caee321bcc1470ade9e80dbe671b79d02b18a85a52b7b56b0",
+   "presets": [
+    {
+     "path": "Flutes/Praise Da Lord - Flute.json",
+     "url": "Flutes-Praise-Da-Lord-Flute.r1/Flutes/Praise%20Da%20Lord%20-%20Flute.json",
+     "sha256": "0cb5b44e15ccdb74c8daca8adb567465d159d83f8789ea9b8e706c450cc13beb",
+     "size": 49095
+    }
+   ]
+  },
+  {
+   "id": "Flutes/Wat It Feel Lyke - Flute",
+   "rev": 1,
+   "src": "a0854a0b48b57decec5048d4f7930890698b8853b3fb7d34c69e505375173bbf",
+   "presets": [
+    {
+     "path": "Flutes/Wat It Feel Lyke - Flute.json",
+     "url": "Flutes-Wat-It-Feel-Lyke-Flute.r1/Flutes/Wat%20It%20Feel%20Lyke%20-%20Flute.json",
+     "sha256": "acbec4f48b08f38c2a2b3afd48437ae46884ed5cc06e2aa0dabbb2b651e818d4",
+     "size": 49095
+    }
+   ]
+  },
+  {
+   "id": "Flutes/You're Under Arrest - FX Pursuit Whistle",
+   "rev": 1,
+   "src": "506ed1fc6ea7e97b2614a28d3daf4fd49f5a7b590a8bbc78b7ee880edcd6d376",
+   "presets": [
+    {
+     "path": "Flutes/You're Under Arrest - WHISTLE.json",
+     "url": "Flutes-You-re-Under-Arrest-FX-Pursuit-Whistle.r1/Flutes/You%27re%20Under%20Arrest%20-%20WHISTLE.json",
+     "sha256": "f70d3ba6209cfb48ec4c91c8f64f7eaf42b19a94fe7bb30022cda784406b1c96",
+     "size": 49133
+    }
+   ]
+  },
+  {
    "id": "Guitars/Flower In A Hurricane - Guitar Riff",
    "rev": 1,
    "src": "eee0f9655ac8359a1efbacedd5d05e1a03f8243170cae9d4b8aaa79ca4e95cc0",
@@ -54,6 +748,45 @@
      "url": "Guitars-Flower-In-A-Hurricane-Guitar-Riff.r1/Guitars/Flower%20In%20A%20Hurricane%20-%20Guitar%20Riff.json",
      "sha256": "2ba3e95ff4fe04a2ea84830d8505a17208ae9a5b3eeef9cbe642e409b8abd79d",
      "size": 49120
+    }
+   ]
+  },
+  {
+   "id": "Guitars/Roxanne Guitar",
+   "rev": 1,
+   "src": "173defa8f0c2f3e51358075c794c987c65dd2d3bc4e9c997bc4f002e9c653ddc",
+   "presets": [
+    {
+     "path": "Guitars/Roxanne - Guitar.json",
+     "url": "Guitars-Roxanne-Guitar.r1/Guitars/Roxanne%20-%20Guitar.json",
+     "sha256": "1b4c367ffac9aced3132f971973e93f6b7f161c758bdcbdd358f17517dffe3b7",
+     "size": 49079
+    }
+   ]
+  },
+  {
+   "id": "Guitars/Shibuya - Guitar",
+   "rev": 1,
+   "src": "e4158a36515067cb1fdf11fe6a28a490068e9c7da44506e57892c03f67bda450",
+   "presets": [
+    {
+     "path": "Guitars/Shibuya - Guitar.json",
+     "url": "Guitars-Shibuya-Guitar.r1/Guitars/Shibuya%20-%20Guitar.json",
+     "sha256": "0ebd2a76d7d6d3275bb04af1cddb25a6653c755157ac82d69cb91981fd9cdb0a",
+     "size": 49091
+    }
+   ]
+  },
+  {
+   "id": "Keys/ETA - E Piano",
+   "rev": 1,
+   "src": "9f91717bdb547e5e466c7ec59f12d989cad7b807cc6c8925c3eb5a3e09fe32c9",
+   "presets": [
+    {
+     "path": "Keys/ETA - E Piano.json",
+     "url": "Keys-ETA-E-Piano.r1/Keys/ETA%20-%20E%20Piano.json",
+     "sha256": "f9a9a9e9c247583d5a053c77c4033e68a014ab3b710497c10a7432f22dd5423a",
+     "size": 49061
     }
    ]
   },
@@ -94,6 +827,58 @@
    ]
   },
   {
+   "id": "Keys/Hell Shell - E Piano",
+   "rev": 1,
+   "src": "6423513393e0ed3f785eae9532b71e4d1ba194335c62509500425dd8c464163b",
+   "presets": [
+    {
+     "path": "Keys/Hell Shell - E Piano.json",
+     "url": "Keys-Hell-Shell-E-Piano.r1/Keys/Hell%20Shell%20-%20E%20Piano.json",
+     "sha256": "a00955b98643c271e2241c82c6581e618d47118dc87cf9ca8ab226c6432efdeb",
+     "size": 49084
+    }
+   ]
+  },
+  {
+   "id": "Keys/It's Me - KY Sparkle 95",
+   "rev": 1,
+   "src": "27a10c28efb79389e4fdc8eb212cce998a5a1fdd0c6d7324dea4e29a3e2e99d1",
+   "presets": [
+    {
+     "path": "Keys/It's Me - KEY.json",
+     "url": "Keys-It-s-Me-KY-Sparkle-95.r1/Keys/It%27s%20Me%20-%20KEY.json",
+     "sha256": "821445e2c568218e6a3ac1cd26e40db8514dac055fe69bf04217a2db6c6321fc",
+     "size": 49078
+    }
+   ]
+  },
+  {
+   "id": "Keys/It's Me - PN Emotional Upright",
+   "rev": 1,
+   "src": "35f1c27e8c8b6b0326116383322d4b24e34830964d8dafe7e439508d4afb2a60",
+   "presets": [
+    {
+     "path": "Keys/It's Me - PIANO.json",
+     "url": "Keys-It-s-Me-PN-Emotional-Upright.r1/Keys/It%27s%20Me%20-%20PIANO.json",
+     "sha256": "fbc660a09057731b236cdaf5ba2f034c3c7f30c1d605068fb30ed52c37557412",
+     "size": 49094
+    }
+   ]
+  },
+  {
+   "id": "Keys/KIDS - E Piano",
+   "rev": 1,
+   "src": "f59707a3c068f74cdcc2837f9dede06cbedb6e128572cd5e37271055bff49862",
+   "presets": [
+    {
+     "path": "Keys/KIDS - E Piano.json",
+     "url": "Keys-KIDS-E-Piano.r1/Keys/KIDS%20-%20E%20Piano.json",
+     "sha256": "3ddb580d7d2a154e24ceaf1e528478d1fa2d997de92ab6071456e370ed22fea6",
+     "size": 49060
+    }
+   ]
+  },
+  {
    "id": "Keys/Passionfruit - Piano",
    "rev": 1,
    "src": "dd1cea20b7e1869c7872622fd1498a16583980fffe2f38412ce851ce2643b6f2",
@@ -108,6 +893,71 @@
      "url": "Keys-Passionfruit-Piano.r1/Keys/Passionfruit%20-%20Piano.json",
      "sha256": "539dc065fb25fb56fea03701e38285c1282773ca21e3dedefba222176061cf3c",
      "size": 49067
+    }
+   ]
+  },
+  {
+   "id": "Keys/Pink Dread - Piano",
+   "rev": 1,
+   "src": "e9af8cf8f41f1d6e3b77bf6466cd304403a01c4fbdb785870760451dedde01e9",
+   "presets": [
+    {
+     "path": "Keys/Pink Dread - Piano.json",
+     "url": "Keys-Pink-Dread-Piano.r1/Keys/Pink%20Dread%20-%20Piano.json",
+     "sha256": "0c7c3b35874edf7cbb3b14160dd2c42ccb36c403bf3b01aade84022629f23ad9",
+     "size": 49071
+    }
+   ]
+  },
+  {
+   "id": "Keys/Stay - Key",
+   "rev": 1,
+   "src": "62685db09edd4be35a6bfefc07663fcadb28a40391cef1a05c870abb02ad3750",
+   "presets": [
+    {
+     "path": "Keys/Stay - Key.json",
+     "url": "Keys-Stay-Key.r1/Keys/Stay%20-%20Key.json",
+     "sha256": "ea3f63d90ab514aef6930174417735163943b8ae13e2df0cde2cb727e28697c0",
+     "size": 49057
+    }
+   ]
+  },
+  {
+   "id": "Keys/Wasted - Piano",
+   "rev": 1,
+   "src": "b03afeb8358962561e0d443f240d7a160fecc0ed943283d7a5944fa15b8d4915",
+   "presets": [
+    {
+     "path": "Keys/Wasted - Piano.json",
+     "url": "Keys-Wasted-Piano.r1/Keys/Wasted%20-%20Piano.json",
+     "sha256": "c9f3b893d119e1abd000ee436e8b208cce755d078dc98b8286103c93f351f58c",
+     "size": 49066
+    }
+   ]
+  },
+  {
+   "id": "Keys/Ya Hit - Keys",
+   "rev": 1,
+   "src": "6a2ef690606b34f8106a1e22ee57072889ac57d637ace869a3279daf27cc1d97",
+   "presets": [
+    {
+     "path": "Keys/Ya Hit - Key.json",
+     "url": "Keys-Ya-Hit-Keys.r1/Keys/Ya%20Hit%20-%20Key.json",
+     "sha256": "5b40a0fbe2f5cf85396d77a8bd4c02ce5245f6677e2894214a0cb38fa9e8ceb7",
+     "size": 49058
+    }
+   ]
+  },
+  {
+   "id": "Keys/You're Under Arrest - CHRD Crime Key",
+   "rev": 1,
+   "src": "9b5ebcc5e01934910d8d4d149dbeca74131497c633c27582cf57279e26885225",
+   "presets": [
+    {
+     "path": "Keys/You're Under Arrest - CHORDS.json",
+     "url": "Keys-You-re-Under-Arrest-CHRD-Crime-Key.r1/Keys/You%27re%20Under%20Arrest%20-%20CHORDS.json",
+     "sha256": "7b7d721df73a4be24262bd4fa807734971cc6f7a9850c3bc944e26545d06812e",
+     "size": 49119
     }
    ]
   },
@@ -130,6 +980,822 @@
    ]
   },
   {
+   "id": "Leads/Bane - Lead",
+   "rev": 1,
+   "src": "1dba4c00000294d901c97c0c48eaf78d0eb529cbd4d81c0c8a5661d97e7e4c4a",
+   "presets": [
+    {
+     "path": "Leads/Bane - Lead.json",
+     "url": "Leads-Bane-Lead.r1/Leads/Bane%20-%20Lead.json",
+     "sha256": "c62344b189bb31df3a1352e0b98f0aa6a42db9ab7209ac6d3abf3657299db712",
+     "size": 49066
+    }
+   ]
+  },
+  {
+   "id": "Leads/CELEBRATION - LD Detuned Screech",
+   "rev": 1,
+   "src": "309b992436998d1074930b70635a99478545f39d450acfe986f89c2d11539ddc",
+   "presets": [
+    {
+     "path": "Leads/CELEBRATION - LEAD 1.json",
+     "url": "Leads-CELEBRATION-LD-Detuned-Screech.r1/Leads/CELEBRATION%20-%20LEAD%201.json",
+     "sha256": "d0bedf07b36b6ab70a782ba9c05e920ef0d858fed1abf40240749eb88de9275d",
+     "size": 49114
+    }
+   ]
+  },
+  {
+   "id": "Leads/CELEBRATION - LD Harder",
+   "rev": 1,
+   "src": "bd8deb80a502503be10a67e336ca5d3bb0827e79c796a73dc07d13dd099973a8",
+   "presets": [
+    {
+     "path": "Leads/CELEBRATION - LEAD 2.json",
+     "url": "Leads-CELEBRATION-LD-Harder.r1/Leads/CELEBRATION%20-%20LEAD%202.json",
+     "sha256": "546dcd26d8b506f5952d1151d3907b77d0ffd3d78d2533cda8d4b458b7a9c361",
+     "size": 49096
+    }
+   ]
+  },
+  {
+   "id": "Leads/Clima Lindo - Clima Lindo Main Lead",
+   "rev": 1,
+   "src": "8d7d825cad5b09c9c1248ac8f780063518bbdc537beb47a1692c298c97e96a9b",
+   "presets": [
+    {
+     "path": "Leads/Clima Lindo - Lead.json",
+     "url": "Leads-Clima-Lindo-Clima-Lindo-Main-Lead.r1/Leads/Clima%20Lindo%20-%20Lead.json",
+     "sha256": "229eb908d339c75340b44fe40708ac5bc2009399a58ddfb24ee44a5b97cfb3d2",
+     "size": 49111
+    }
+   ]
+  },
+  {
+   "id": "Leads/Come N Go - Lead",
+   "rev": 1,
+   "src": "041d6dac44d92cc64b4a257f96b498fe2b178f138d4ec62128e3d262d79f9edf",
+   "presets": [
+    {
+     "path": "Leads/Come N Go - Lead.json",
+     "url": "Leads-Come-N-Go-Lead.r1/Leads/Come%20N%20Go%20-%20Lead.json",
+     "sha256": "8a2908f88ca8cb9c0c75066f102c7fc9c4d7f3ccf675627b800ec78458e74b50",
+     "size": 49071
+    }
+   ]
+  },
+  {
+   "id": "Leads/Countup - Background Lead",
+   "rev": 1,
+   "src": "d0fce36b8af1ee8f888141ccbc718f96af7130f8d40246caf68f7d2e1530d97a",
+   "presets": [
+    {
+     "path": "Leads/Countup - Lead 1.json",
+     "url": "Leads-Countup-Background-Lead.r1/Leads/Countup%20-%20Lead%201.json",
+     "sha256": "94dd3df7af0b112b2b71e82a7394caa89ced0166335c20a8a76ef71de37ce9db",
+     "size": 49089
+    }
+   ]
+  },
+  {
+   "id": "Leads/Countup - Lead",
+   "rev": 1,
+   "src": "af2588be7376e1c94f610f8c7eff3058aad56518d1c14bfe37b01275d1d299a1",
+   "presets": [
+    {
+     "path": "Leads/Countup - Lead 2.json",
+     "url": "Leads-Countup-Lead.r1/Leads/Countup%20-%20Lead%202.json",
+     "sha256": "d613c4e885fdf97af60dcdfa1e30128dc5e820864df176b1c4602056c1376888",
+     "size": 49067
+    }
+   ]
+  },
+  {
+   "id": "Leads/Cry For Me - Lead",
+   "rev": 1,
+   "src": "c6f5ffa2157aaee4e988e0a0bb7b6c90e900eb646ff410c2505afc4731e03da5",
+   "presets": [
+    {
+     "path": "Leads/Cry For Me - Lead.json",
+     "url": "Leads-Cry-For-Me-Lead.r1/Leads/Cry%20For%20Me%20-%20Lead.json",
+     "sha256": "e7ec5899ffadc11411b2a93c5a11cac5aaa303b2d324beb6368aa4653d9f0057",
+     "size": 49080
+    }
+   ]
+  },
+  {
+   "id": "Leads/Dia Delicia - Dia Delicia Lead",
+   "rev": 1,
+   "src": "ab208e2cd4f1c56a6d869bdab816cf4e3c510b08b6084b8db84981bc8afac4b7",
+   "presets": [
+    {
+     "path": "Leads/Dia Delicia - Lead.json",
+     "url": "Leads-Dia-Delicia-Dia-Delicia-Lead.r1/Leads/Dia%20Delicia%20-%20Lead.json",
+     "sha256": "847a904978d1341e09a98fa10f23150a38f7e39b5605d12de7ed875084048b28",
+     "size": 49103
+    }
+   ]
+  },
+  {
+   "id": "Leads/Did I Tell U That I Miss U - Lead",
+   "rev": 1,
+   "src": "885e1eefb91ac203eacea576d89eb260e226278fa8a806d0e6a2ea55593a2ffd",
+   "presets": [
+    {
+     "path": "Leads/Did I Tell U That I Miss U - Lead.json",
+     "url": "Leads-Did-I-Tell-U-That-I-Miss-U-Lead.r1/Leads/Did%20I%20Tell%20U%20That%20I%20Miss%20U%20-%20Lead.json",
+     "sha256": "e23c94c4588ac73cb19bd1a4d4164e789f11ac3090f6de8520a5e951bc3938f3",
+     "size": 49123
+    }
+   ]
+  },
+  {
+   "id": "Leads/Double - Lead",
+   "rev": 1,
+   "src": "85d0d0dd0bfde79bdf6ed649c48cbf59692c4655a18d6ac6b5436903b32da146",
+   "presets": [
+    {
+     "path": "Leads/Double - Lead.json",
+     "url": "Leads-Double-Lead.r1/Leads/Double%20-%20Lead.json",
+     "sha256": "5df8ad4a27a3f36159cea6b4bd6adbb7698b15cd9c24bed583ef19ea44fdc541",
+     "size": 49062
+    }
+   ]
+  },
+  {
+   "id": "Leads/Ela Ke Leitada - Ela Ke Leitada Lead",
+   "rev": 1,
+   "src": "cc1add24278ec3294430123e3599d84df26233eb7f5b3a77dc70410d6b28e0d1",
+   "presets": [
+    {
+     "path": "Leads/Ela Ke Leitada - Lead.json",
+     "url": "Leads-Ela-Ke-Leitada-Ela-Ke-Leitada-Lead.r1/Leads/Ela%20Ke%20Leitada%20-%20Lead.json",
+     "sha256": "bc8752a69328f93604d34e18ab7ce316da9d581c20dd0cf502c86555c927a8b8",
+     "size": 49123
+    }
+   ]
+  },
+  {
+   "id": "Leads/Gimme More - Lead",
+   "rev": 1,
+   "src": "80b5106d6a306f0b5d10f63283b0b31310cfa21d0061fe5481ae3aed7651dc1f",
+   "pack": {
+    "url": "Leads-Gimme-More-Lead.r1.fspack",
+    "sha256": "a3328ab268b79f3225e1ee02ab54d10f365984a6e63824434def1cf1de0282e1",
+    "size": 6754298
+   },
+   "presets": [
+    {
+     "path": "Leads/Gimme More - Lead.json",
+     "url": "Leads-Gimme-More-Lead.r1/Leads/Gimme%20More%20-%20Lead.json",
+     "sha256": "2b114801dffe73154b82cdc296bb5ea94dc7b17c2dc2b0a0023c4500f9f98fc3",
+     "size": 49088
+    }
+   ]
+  },
+  {
+   "id": "Leads/Hardy Boys - Lead",
+   "rev": 1,
+   "src": "4cd5eb94b319c0435384a7af2b6a4a05332e2cca533eaa9a41186dcc3c331e37",
+   "presets": [
+    {
+     "path": "Leads/Hardy Boys - Lead.json",
+     "url": "Leads-Hardy-Boys-Lead.r1/Leads/Hardy%20Boys%20-%20Lead.json",
+     "sha256": "98baebb156fa0e10bacaaf31e37444bd49f60332fac14129987fde8b1923210f",
+     "size": 49074
+    }
+   ]
+  },
+  {
+   "id": "Leads/Hell Shell - Lead",
+   "rev": 1,
+   "src": "0e792d65988c4e4de0d2cafe726a090f3825e9a4ebbb4f106db2257f15b96f3d",
+   "presets": [
+    {
+     "path": "Leads/Hell Shell - Lead.json",
+     "url": "Leads-Hell-Shell-Lead.r1/Leads/Hell%20Shell%20-%20Lead.json",
+     "sha256": "8a6c865543933dd98bd1b554f92d8be0a93bbc20c50563502936ec8ffab2ffaf",
+     "size": 49080
+    }
+   ]
+  },
+  {
+   "id": "Leads/IDGAF - Main Lead",
+   "rev": 1,
+   "src": "ea7afafedc9d1dfe625594f502ccf82fb3303a3af2051c53516b020db717403b",
+   "presets": [
+    {
+     "path": "Leads/IDGAF - Lead 1.json",
+     "url": "Leads-IDGAF-Main-Lead.r1/Leads/IDGAF%20-%20Lead%201.json",
+     "sha256": "5e4c486289c6ba8deb278a8546b6ec4f0f1965bc615ba3e7e662ff40ae9f91fc",
+     "size": 49072
+    }
+   ]
+  },
+  {
+   "id": "Leads/IDGAF Lead",
+   "rev": 1,
+   "src": "e60eb436c412c8252792e48a4ca223d6123ac978c826ed1e5668fae4585622b7",
+   "presets": [
+    {
+     "path": "Leads/IDGAF - Lead 2.json",
+     "url": "Leads-IDGAF-Lead.r1/Leads/IDGAF%20-%20Lead%202.json",
+     "sha256": "3395c5785742731cb8d4ad2126b3cf6223ef937858fbee056f93b714bd06ff74",
+     "size": 49058
+    }
+   ]
+  },
+  {
+   "id": "Leads/Jus Better - Sine Lead",
+   "rev": 1,
+   "src": "ea635e90ea31e89aeb4f9d509a770b680a6c65bbf2f8d1bc1b018d5320292965",
+   "presets": [
+    {
+     "path": "Leads/Jus Better - Lead.json",
+     "url": "Leads-Jus-Better-Sine-Lead.r1/Leads/Jus%20Better%20-%20Lead.json",
+     "sha256": "36c880fb955dbfca3126c89adcf42f9da91a62ab0072735479493b04e5fcac0d",
+     "size": 49084
+    }
+   ]
+  },
+  {
+   "id": "Leads/KIDS - Lead",
+   "rev": 1,
+   "src": "9e1f3b166a3ba8c8b0da2557bf516d4c28f25caecd411920c4a7fa394df94f15",
+   "presets": [
+    {
+     "path": "Leads/KIDS - Lead 1.json",
+     "url": "Leads-KIDS-Lead.r1/Leads/KIDS%20-%20Lead%201.json",
+     "sha256": "98f764526f93a8fc885e4c760da91d786f61d34d0bdbff40cb7ff5b64168db9f",
+     "size": 49058
+    }
+   ]
+  },
+  {
+   "id": "Leads/KIDS - Lead 2",
+   "rev": 1,
+   "src": "95c1e9a6ef04f4d2c2e60c51056b022acb281fd9e056236571916ac49e8ab794",
+   "presets": [
+    {
+     "path": "Leads/KIDS - Lead 2.json",
+     "url": "Leads-KIDS-Lead-2.r1/Leads/KIDS%20-%20Lead%202.json",
+     "sha256": "ca6a59076ea46b005201bcb500ac313e42e5bc489243f768d4f5f9e4713b863d",
+     "size": 49062
+    }
+   ]
+  },
+  {
+   "id": "Leads/Krank - Lead One Shot",
+   "rev": 1,
+   "src": "2fe86cddd5dcbb9df99a721560eceb2da583cf249ca3acdecd872611dc97f353",
+   "presets": [
+    {
+     "path": "Leads/Krank - Lead.json",
+     "url": "Leads-Krank-Lead-One-Shot.r1/Leads/Krank%20-%20Lead.json",
+     "sha256": "68a25741f2d47944e0ee9e013f1298464286b50c5362eb0bf123053d101262ad",
+     "size": 49077
+    }
+   ]
+  },
+  {
+   "id": "Leads/Mist - Lead",
+   "rev": 1,
+   "src": "db4fc10f0b9da6e9b7185dcb55f2529e8071e89468a1e4ae3b78a329f090e910",
+   "presets": [
+    {
+     "path": "Leads/Mist - Lead.json",
+     "url": "Leads-Mist-Lead.r1/Leads/Mist%20-%20Lead.json",
+     "sha256": "65eb2009670924b011ae2adcfa3eca1255e9ac456fada359772decf8bc216fa5",
+     "size": 49060
+    }
+   ]
+  },
+  {
+   "id": "Leads/Montagem Alquimia - Montagem Alquimia Lead",
+   "rev": 1,
+   "src": "57885e233b30a3749aa61e2d9cc7930ae1e72f93cf5b1bb97ea92ca3ef91f689",
+   "presets": [
+    {
+     "path": "Leads/Montagem Alquimia - Lead.json",
+     "url": "Leads-Montagem-Alquimia-Montagem-Alquimia-Lead.r1/Leads/Montagem%20Alquimia%20-%20Lead.json",
+     "sha256": "0945c106b2593401ee6a69d0016b01362155733518d587699d220cf0d0deb50c",
+     "size": 49133
+    }
+   ]
+  },
+  {
+   "id": "Leads/Montagem Fearless - Montagem Fearless Lead",
+   "rev": 1,
+   "src": "4384b1d33ff1bcebf6523784a834768e0427b5f9de93ad9a99ba6e79a0ff510c",
+   "presets": [
+    {
+     "path": "Leads/Montagem Fearless - Lead.json",
+     "url": "Leads-Montagem-Fearless-Montagem-Fearless-Lead.r1/Leads/Montagem%20Fearless%20-%20Lead.json",
+     "sha256": "9e70f727e660e1e51d1d2634974526209e2827b5b2a9edba73d78814e8bfedba",
+     "size": 49137
+    }
+   ]
+  },
+  {
+   "id": "Leads/Montagem Tenta - Montagem Tenta Lead",
+   "rev": 1,
+   "src": "319ecd3f40a86b208f75e6077c5db23dd4fe2716218370c2da9024ccba1cc630",
+   "presets": [
+    {
+     "path": "Leads/Montagem Tenta - Lead.json",
+     "url": "Leads-Montagem-Tenta-Montagem-Tenta-Lead.r1/Leads/Montagem%20Tenta%20-%20Lead.json",
+     "sha256": "7d439d2a03d399a1d871d92e4a77e37bd463a667f672d2bb3f8a7505c2b2eb83",
+     "size": 49119
+    }
+   ]
+  },
+  {
+   "id": "Leads/Montagem Xonada - Montagem Xonada Lead",
+   "rev": 1,
+   "src": "49ab8329b6b62d5a6e4788262d872c6e3b7b56e3c9bbb77565586cbcac43c4bd",
+   "presets": [
+    {
+     "path": "Leads/Montagem Xonada - Lead.json",
+     "url": "Leads-Montagem-Xonada-Montagem-Xonada-Lead.r1/Leads/Montagem%20Xonada%20-%20Lead.json",
+     "sha256": "bbd8a3b04c7d5a38d3097db6581e397d0200cd6b1564053a9325bd423f6b5e55",
+     "size": 49121
+    }
+   ]
+  },
+  {
+   "id": "Leads/My Wrist - Lead High",
+   "rev": 1,
+   "src": "2169b0fbf6a0a0bea3443c3cc89b2b78f129fae3f99b46a8d2a4151ce44aa307",
+   "presets": [
+    {
+     "path": "Leads/My Wrist - Lead.json",
+     "url": "Leads-My-Wrist-Lead-High.r1/Leads/My%20Wrist%20-%20Lead.json",
+     "sha256": "11b053487f753548000b34a86d71e0d5019774bea6853f078502270365d017a6",
+     "size": 49078
+    }
+   ]
+  },
+  {
+   "id": "Leads/Off The Map - Chorus Lead",
+   "rev": 1,
+   "src": "d8ab2cff22720f9b695e26acfbcdbb524ab79d9a75fab36b218c1bddbe275bd2",
+   "presets": [
+    {
+     "path": "Leads/Off The Map - Lead 1.json",
+     "url": "Leads-Off-The-Map-Chorus-Lead.r1/Leads/Off%20The%20Map%20-%20Lead%201.json",
+     "sha256": "f8c99303512e0ecc66e4549f25a87771c0fdcba89bad488adb299c26578d5135",
+     "size": 49096
+    }
+   ]
+  },
+  {
+   "id": "Leads/Off The Map - Lead 2",
+   "rev": 1,
+   "src": "ddb64a7cac150ac193b816d3cd56fbb802f80ed526cab0456f11d9a94876ccc2",
+   "presets": [
+    {
+     "path": "Leads/Off The Map - Lead 2.json",
+     "url": "Leads-Off-The-Map-Lead-2.r1/Leads/Off%20The%20Map%20-%20Lead%202.json",
+     "sha256": "bfc6833afa5e80df9e2358f07b9b17b2b70a0962b001b8e7dea4bc3f99edf69f",
+     "size": 49086
+    }
+   ]
+  },
+  {
+   "id": "Leads/On Tha Line - Main Lead",
+   "rev": 1,
+   "src": "1517d95b105d8258d488197eef1bae21c67d8a2c103e90684aa784fb338bf820",
+   "presets": [
+    {
+     "path": "Leads/On Tha Line - Lead.json",
+     "url": "Leads-On-Tha-Line-Main-Lead.r1/Leads/On%20Tha%20Line%20-%20Lead.json",
+     "sha256": "26bcf4465c3844560596d2958a6ef250248b9e90261195b10e155e1e67bc2d7d",
+     "size": 49087
+    }
+   ]
+  },
+  {
+   "id": "Leads/Overseas - Overseas Glide Lead",
+   "rev": 1,
+   "src": "6d06d4f383ff4a26dd90fe8cebd53b2168a3748f310a4120b140724b18e9194d",
+   "presets": [
+    {
+     "path": "Leads/Overseas - Lead.json",
+     "url": "Leads-Overseas-Overseas-Glide-Lead.r1/Leads/Overseas%20-%20Lead.json",
+     "sha256": "4185504cd02b2b074ac3f81b602afb08d544876dad654a196057f4355f74e808",
+     "size": 49104
+    }
+   ]
+  },
+  {
+   "id": "Leads/Paranoid - Background Lead",
+   "rev": 1,
+   "src": "6ec1c187b2c9bb286b1e8a47990dc4a52b7bcc3a1f913ef4a0c18b339e757d61",
+   "presets": [
+    {
+     "path": "Leads/Paranoid - Lead.json",
+     "url": "Leads-Paranoid-Background-Lead.r1/Leads/Paranoid%20-%20Lead.json",
+     "sha256": "a6ee8f0abb2ccd56820abea5113a618160e6803630f247b630917642de9a25a1",
+     "size": 49096
+    }
+   ]
+  },
+  {
+   "id": "Leads/Place - Lead",
+   "rev": 1,
+   "src": "ff9afff8eccd0a953f98b9dd63202278173071e0e57340f4d07ab6f4d4d6efbe",
+   "presets": [
+    {
+     "path": "Leads/Place - Lead.json",
+     "url": "Leads-Place-Lead.r1/Leads/Place%20-%20Lead.json",
+     "sha256": "f731f3abd5e4dc1a0cf74fd5ba0493cf14de54968f3d92592d24488c88ce8321",
+     "size": 49068
+    }
+   ]
+  },
+  {
+   "id": "Leads/SUGAR HONEY ICE TEA - LD Honey Surge",
+   "rev": 1,
+   "src": "412883ddc641a96903f5174619bcdded573cdda2f14db24f757e144e2a0f17e9",
+   "presets": [
+    {
+     "path": "Leads/SUGAR HONEY ICE TEA - LEAD 1.json",
+     "url": "Leads-SUGAR-HONEY-ICE-TEA-LD-Honey-Surge.r1/Leads/SUGAR%20HONEY%20ICE%20TEA%20-%20LEAD%201.json",
+     "sha256": "ccbb667a36967b9f4581a6155e1824ef740e83b97aa4affb37fe436e0855965c",
+     "size": 49130
+    }
+   ]
+  },
+  {
+   "id": "Leads/SUGAR HONEY ICE TEA - LD Just Thick",
+   "rev": 1,
+   "src": "9f00c6574082e682ef92ad8704e27d3a41d9aef3d5f407ed0c78c245666cdd40",
+   "presets": [
+    {
+     "path": "Leads/SUGAR HONEY ICE TEA - LEAD 2.json",
+     "url": "Leads-SUGAR-HONEY-ICE-TEA-LD-Just-Thick.r1/Leads/SUGAR%20HONEY%20ICE%20TEA%20-%20LEAD%202.json",
+     "sha256": "954d263af26a59b6c8334b6c255dd23df1112c4fe8f7c40bd10e26da7876c32b",
+     "size": 49128
+    }
+   ]
+  },
+  {
+   "id": "Leads/SUGAR HONEY ICE TEA - LD Lime Rush",
+   "rev": 1,
+   "src": "51fbdfac7f8fe6ebcb636b33831bd19a3d420dc989b1cfc53a37019502923797",
+   "presets": [
+    {
+     "path": "Leads/SUGAR HONEY ICE TEA - LEAD 3.json",
+     "url": "Leads-SUGAR-HONEY-ICE-TEA-LD-Lime-Rush.r1/Leads/SUGAR%20HONEY%20ICE%20TEA%20-%20LEAD%203.json",
+     "sha256": "aa3793fdfaffcc149b2b33f8797984ecede2f6be83759e2602019bbf0f30d65a",
+     "size": 49126
+    }
+   ]
+  },
+  {
+   "id": "Leads/SUGAR HONEY ICE TEA - LD Shadow Saw",
+   "rev": 1,
+   "src": "68b7a9a94bfa63e808617eedd784fdf74ac1da09faead1b5efb4693ee5e34353",
+   "presets": [
+    {
+     "path": "Leads/SUGAR HONEY ICE TEA - LEAD 4.json",
+     "url": "Leads-SUGAR-HONEY-ICE-TEA-LD-Shadow-Saw.r1/Leads/SUGAR%20HONEY%20ICE%20TEA%20-%20LEAD%204.json",
+     "sha256": "2ef2182842f2617563712a764a73357d6fd75c8cfbe10646b52dd2e17942e3cc",
+     "size": 49128
+    }
+   ]
+  },
+  {
+   "id": "Leads/SUGAR HONEY ICE TEA - LD Sugar Buzz",
+   "rev": 1,
+   "src": "45ce9320a6b716e8ef6a8eebaf530d7a15d291d5e267d53aae432bf67003da7c",
+   "presets": [
+    {
+     "path": "Leads/SUGAR HONEY ICE TEA - LEAD 5.json",
+     "url": "Leads-SUGAR-HONEY-ICE-TEA-LD-Sugar-Buzz.r1/Leads/SUGAR%20HONEY%20ICE%20TEA%20-%20LEAD%205.json",
+     "sha256": "22a06ee160bce988a5af5568eb7bcd10f2c36033e96ed6b6498f68c58fcb3ce4",
+     "size": 49128
+    }
+   ]
+  },
+  {
+   "id": "Leads/SUGAR HONEY ICE TEA - LD Sugar Buzz (edited)",
+   "rev": 1,
+   "src": "2c6611328780b18f3e671fffe0bda5adba714c5028a366480dd633f2f4fd5d0f",
+   "presets": [
+    {
+     "path": "Leads/SUGAR HONEY ICE TEA - LEAD 6.json",
+     "url": "Leads-SUGAR-HONEY-ICE-TEA-LD-Sugar-Buzz-edited.r1/Leads/SUGAR%20HONEY%20ICE%20TEA%20-%20LEAD%206.json",
+     "sha256": "8336a60d6721b3154d555dc66c7579c33a70bbd701b375dfdbc1f0625689f6d5",
+     "size": 49146
+    }
+   ]
+  },
+  {
+   "id": "Leads/Shibuya - Lead",
+   "rev": 1,
+   "src": "100305463f3533d758cd686e3df405f661c8f28909863d532498defce07fedf8",
+   "presets": [
+    {
+     "path": "Leads/Shibuya - Lead.json",
+     "url": "Leads-Shibuya-Lead.r1/Leads/Shibuya%20-%20Lead.json",
+     "sha256": "2298caaa32534d4f06821a200e7f2ddf251aa51b585bb7712589a843410f8f93",
+     "size": 49083
+    }
+   ]
+  },
+  {
+   "id": "Leads/Sorry Bout That - Main Lead",
+   "rev": 1,
+   "src": "352f29f7b986069062231059d0988bc5a6d68d14c1dae48d5bebfb608353598f",
+   "presets": [
+    {
+     "path": "Leads/Sorry Bout That - Lead.json",
+     "url": "Leads-Sorry-Bout-That-Main-Lead.r1/Leads/Sorry%20Bout%20That%20-%20Lead.json",
+     "sha256": "6e98aedfb6a10bbf1c95bdd4cd8f98b0ae90a4e1a9c4d03203ebce2e9370a369",
+     "size": 49099
+    }
+   ]
+  },
+  {
+   "id": "Leads/Split - Lead One Shot",
+   "rev": 1,
+   "src": "cf12b77c6b176f0d72c4a99137b9ed2ed3c943044ea090fdc92268a5ba0bc6eb",
+   "presets": [
+    {
+     "path": "Leads/Split - Lead.json",
+     "url": "Leads-Split-Lead-One-Shot.r1/Leads/Split%20-%20Lead.json",
+     "sha256": "98c7d926f800e57f7bd432cbd5f631353e558721d1b90d5c93dd6e78cd756c5c",
+     "size": 49077
+    }
+   ]
+  },
+  {
+   "id": "Leads/Super Cell - Main Lead",
+   "rev": 1,
+   "src": "b0cda027f903736a9db5300f720001af12969117ee0f4e4e32d26c906efd521e",
+   "presets": [
+    {
+     "path": "Leads/Super Cell - Lead.json",
+     "url": "Leads-Super-Cell-Main-Lead.r1/Leads/Super%20Cell%20-%20Lead.json",
+     "sha256": "04b8d9695dbcc9659860c9e6423cd8ade01dd1d3f791d2ad759389a3a3c1aadd",
+     "size": 49092
+    }
+   ]
+  },
+  {
+   "id": "Leads/Swerved It - Main Lead",
+   "rev": 1,
+   "src": "abd19b584bae08e77dc7312943f9349d658faf1f697aad3557393ff5d5a20b2f",
+   "presets": [
+    {
+     "path": "Leads/Swerved It - Lead.json",
+     "url": "Leads-Swerved-It-Main-Lead.r1/Leads/Swerved%20It%20-%20Lead.json",
+     "sha256": "1c31bf733d13f8116f45c6aff8eb9a06f562e2ae7799d18d9178321c03f78bbf",
+     "size": 49084
+    }
+   ]
+  },
+  {
+   "id": "Leads/Taliban - Square Lead",
+   "rev": 1,
+   "src": "8d3112b728ff04905069bf46caff65ff8e113411860f710191b2a5ad68dca64b",
+   "presets": [
+    {
+     "path": "Leads/Taliban - Lead.json",
+     "url": "Leads-Taliban-Square-Lead.r1/Leads/Taliban%20-%20Lead.json",
+     "sha256": "25925a9fa538c0cd8ea0b499b2e76e49c4d62cb3c73f3a1ce1f2968ec3b88d46",
+     "size": 49079
+    }
+   ]
+  },
+  {
+   "id": "Leads/Talk - Lead One Shot",
+   "rev": 1,
+   "src": "5acc963f9fc61929607ff9cd518f68b4c22e5b3c4b52a16bc8132278527d994a",
+   "presets": [
+    {
+     "path": "Leads/Talk - Lead.json",
+     "url": "Leads-Talk-Lead-One-Shot.r1/Leads/Talk%20-%20Lead.json",
+     "sha256": "e4258723a60bf950c7d6649875e7130ce68b515db99354020602d457dfc5d613",
+     "size": 49074
+    }
+   ]
+  },
+  {
+   "id": "Leads/Trendy Way - Growl",
+   "rev": 1,
+   "src": "0d62888b0f9d48a27cb6ddd9c52f087f701d4cf3cf0868fe2d91e8f159f1c164",
+   "presets": [
+    {
+     "path": "Leads/Trendy Way - Lead 1.json",
+     "url": "Leads-Trendy-Way-Growl.r1/Leads/Trendy%20Way%20-%20Lead%201.json",
+     "sha256": "495e956f7df88c1086db6480be0027d2dbe43fa7fb4dd9846e4f45280ff13b23",
+     "size": 49078
+    }
+   ]
+  },
+  {
+   "id": "Leads/Trendy Way - Sine Lead",
+   "rev": 1,
+   "src": "8d379eae69c86a19121ecdb33c92802359239c951de1b32fd3bc8c9f50bbb7d1",
+   "presets": [
+    {
+     "path": "Leads/Trendy Way - Lead 2.json",
+     "url": "Leads-Trendy-Way-Sine-Lead.r1/Leads/Trendy%20Way%20-%20Lead%202.json",
+     "sha256": "6e696adcafe7e0346b65b4b99d7bd4759c8e81923059681ac9f7b950d93ba92e",
+     "size": 49086
+    }
+   ]
+  },
+  {
+   "id": "Leads/Up off X - Sine Lead",
+   "rev": 1,
+   "src": "59c4a3fc743be1061dbc1d254f27f33f71849f728317fb19d59d0f13db5c41f0",
+   "presets": [
+    {
+     "path": "Leads/Up off X - Lead.json",
+     "url": "Leads-Up-off-X-Sine-Lead.r1/Leads/Up%20off%20X%20-%20Lead.json",
+     "sha256": "4d7d22d4a4cf77de25bd9fd97955c2c2725fe0cd6b85598ee0e7116602b7ece6",
+     "size": 49078
+    }
+   ]
+  },
+  {
+   "id": "Leads/Venetia - Lead One Shot",
+   "rev": 1,
+   "src": "6af8064a148d08a31e95952f8e861e538f8303b6b25dde54dbaedda0d821960d",
+   "presets": [
+    {
+     "path": "Leads/Venetia - Lead.json",
+     "url": "Leads-Venetia-Lead-One-Shot.r1/Leads/Venetia%20-%20Lead.json",
+     "sha256": "28f5ca30c536d00b113c5513810555fea0bc3ac700dbd5e2e51e0780af3f54cc",
+     "size": 49091
+    }
+   ]
+  },
+  {
+   "id": "Leads/Wicked - Lead",
+   "rev": 1,
+   "src": "bdff73eef27b9f8107c242ac6170ac9b81442e1b9d52a38f74e499452e9a27dc",
+   "presets": [
+    {
+     "path": "Leads/Wicked - Lead.json",
+     "url": "Leads-Wicked-Lead.r1/Leads/Wicked%20-%20Lead.json",
+     "sha256": "2456438333034a0e1dcf65d70a3e8546bd0fb1b7895539a9fed8b225b7a41e75",
+     "size": 49064
+    }
+   ]
+  },
+  {
+   "id": "Leads/Ya Hit - Lead",
+   "rev": 1,
+   "src": "c54e7ed3888fcc6b281d1194291533914e65145f31f415ff393658cea705aafe",
+   "presets": [
+    {
+     "path": "Leads/Ya Hit - Lead 1.json",
+     "url": "Leads-Ya-Hit-Lead.r1/Leads/Ya%20Hit%20-%20Lead%201.json",
+     "sha256": "8b834e5bad11c97adb01be37738a31c91f7dcab58108972a6675964682817a47",
+     "size": 49066
+    }
+   ]
+  },
+  {
+   "id": "Leads/Ya Hit - Lead 2",
+   "rev": 1,
+   "src": "87a85148147305facc327630144d6ce1db0f18f7b9046636dfd070e0b8d5c315",
+   "presets": [
+    {
+     "path": "Leads/Ya Hit - Lead 2.json",
+     "url": "Leads-Ya-Hit-Lead-2.r1/Leads/Ya%20Hit%20-%20Lead%202.json",
+     "sha256": "72300473e5afa1bd5ff1dbfc4a6a9cae8506b0d65ce7f28b05c7fdae3e3584c1",
+     "size": 49070
+    }
+   ]
+  },
+  {
+   "id": "Organs/Flatbed Freestyle - Organ",
+   "rev": 1,
+   "src": "bfcb42ede2584355ece88830f9e01099077212ac9b5f43aa666bd9c4cf295b15",
+   "presets": [
+    {
+     "path": "Organs/Flatbed Freestyle - Organ.json",
+     "url": "Organs-Flatbed-Freestyle-Organ.r1/Organs/Flatbed%20Freestyle%20-%20Organ.json",
+     "sha256": "abe5823b90a6a368804c2c8495757ad5b54a4258fe8508de0157a75e3c958a3b",
+     "size": 49107
+    }
+   ]
+  },
+  {
+   "id": "Organs/Hell Shell - Organ",
+   "rev": 1,
+   "src": "a2936769127581a5d9479839e228b68166ee7b33d25bd46f7f3f5b575995b970",
+   "presets": [
+    {
+     "path": "Organs/Hell Shell - Organ.json",
+     "url": "Organs-Hell-Shell-Organ.r1/Organs/Hell%20Shell%20-%20Organ.json",
+     "sha256": "6eff3cca44b7c8d08f20a04c02570ea6f3c517976dd2a764bceb78124213367e",
+     "size": 49083
+    }
+   ]
+  },
+  {
+   "id": "Organs/Me N My Kup - Organ",
+   "rev": 1,
+   "src": "99dbcfca734c167dc35aaa56f0925741c9edc920735eff304721102b3165b9ca",
+   "presets": [
+    {
+     "path": "Organs/Me N My Kup - Organ.json",
+     "url": "Organs-Me-N-My-Kup-Organ.r1/Organs/Me%20N%20My%20Kup%20-%20Organ.json",
+     "sha256": "87f2dda7b40f2cecc39b837f709b051e06f44154d441dc82d61157e42bfe8546",
+     "size": 49086
+    }
+   ]
+  },
+  {
+   "id": "Organs/Pull Up - Accordion",
+   "rev": 1,
+   "src": "8ade748a2dd2f04ad91b670d0d1f6d362083e2727a39bd5a29fed0df98e03599",
+   "presets": [
+    {
+     "path": "Organs/Pull Up - Accordion.json",
+     "url": "Organs-Pull-Up-Accordion.r1/Organs/Pull%20Up%20-%20Accordion.json",
+     "sha256": "7b8f97366ffead0fd0606a3ad7caa9df9cf75ac8079bf17b3411baaf962ce358",
+     "size": 49085
+    }
+   ]
+  },
+  {
+   "id": "Other/2016 cypher",
+   "rev": 1,
+   "src": "eb576ce2147cc7da49bdab622011a4147bfb027c8eccffd6ecd8ae66b25bb8de",
+   "presets": [
+    {
+     "path": "Other/2016 cypher - Sound.json",
+     "url": "Other-2016-cypher.r1/Other/2016%20cypher%20-%20Sound.json",
+     "sha256": "a3f20574f4cf865047ad0128f18241be1eba50bc89615537234978076bb234cf",
+     "size": 49061
+    }
+   ]
+  },
+  {
+   "id": "Other/erase social",
+   "rev": 1,
+   "src": "284c1fb6e608b65bf5c4d661ad76b8ad34b94013c07cdf67896dff204e158890",
+   "presets": [
+    {
+     "path": "Other/erase social - Sound.json",
+     "url": "Other-erase-social.r1/Other/erase%20social%20-%20Sound.json",
+     "sha256": "8cf7e1cafa50b4cbe00b3acc3281747a10f154c72322e425ebbd92546cb615b8",
+     "size": 49073
+    }
+   ]
+  },
+  {
+   "id": "Pads/Gimme More - Pad",
+   "rev": 1,
+   "src": "5b1c1bc030dda86366fcddb831661a4cdcb6e96f29d631fd5793ed49f30b128e",
+   "pack": {
+    "url": "Pads-Gimme-More-Pad.r1.fspack",
+    "sha256": "8e5f2d425c3d68850690b208ffebcc3827a0e6ba81205d2f6b447405e4859dac",
+    "size": 67488995
+   },
+   "presets": [
+    {
+     "path": "Pads/Gimme More - Pad.json",
+     "url": "Pads-Gimme-More-Pad.r1/Pads/Gimme%20More%20-%20Pad.json",
+     "sha256": "d7013395ad2696e54e73649c8a0a3a4443867e92d9643d73e94bb783cfdb7109",
+     "size": 49077
+    }
+   ]
+  },
+  {
+   "id": "Pads/It's Me - SYN Retro Atmos",
+   "rev": 1,
+   "src": "d83ddb8d316b8c152ce58638c2a4772dbaa99fc40b15ca0c28e6b861f57006a4",
+   "presets": [
+    {
+     "path": "Pads/It's Me - SYNTH 1.json",
+     "url": "Pads-It-s-Me-SYN-Retro-Atmos.r1/Pads/It%27s%20Me%20-%20SYNTH%201.json",
+     "sha256": "c0e03df0aea428d1c68ce7a25ca6540dfb009b3cfbd6e5fc2db7067ea6a4c94a",
+     "size": 49087
+    }
+   ]
+  },
+  {
+   "id": "Pads/LV Sandals - Pad",
+   "rev": 1,
+   "src": "8bc188870887f259824b36571356152794b8b626e2079a6da148cb59198dc948",
+   "presets": [
+    {
+     "path": "Pads/LV Sandals - Pad.json",
+     "url": "Pads-LV-Sandals-Pad.r1/Pads/LV%20Sandals%20-%20Pad.json",
+     "sha256": "17cb9d48cee66b7eb97f43f68e6eaa3115e1bbdda288f469824ebda9b4773145",
+     "size": 49071
+    }
+   ]
+  },
+  {
    "id": "Pads/Passionfruit - Pad",
    "rev": 1,
    "src": "94662163df442107fa140942c750b217119f7ddb447432dcd083dc0b3f51c071",
@@ -144,6 +1810,882 @@
      "url": "Pads-Passionfruit-Pad.r1/Pads/Passionfruit%20-%20Pad.json",
      "sha256": "cfcae94c3c79952ad17b107119dd1360379133c50884196b7039db671890394f",
      "size": 49063
+    }
+   ]
+  },
+  {
+   "id": "Pads/Ya Hit - Pad",
+   "rev": 1,
+   "src": "cc008a2f343832ec3f24c31db753c25b397ef85f3bd6bc4b361f5d3e0208c049",
+   "presets": [
+    {
+     "path": "Pads/Ya Hit - Pad.json",
+     "url": "Pads-Ya-Hit-Pad.r1/Pads/Ya%20Hit%20-%20Pad.json",
+     "sha256": "86d3daa399b689358a0500426b144151be01e6fb52ceb175a156396cd604fc40",
+     "size": 49057
+    }
+   ]
+  },
+  {
+   "id": "Percussion/CELEBRATION - DL Crunch Kick Tail",
+   "rev": 1,
+   "src": "01ade7acd467c290add5689cac4b4ee02c90f93a752bbc0bc95b82ada652ff09",
+   "presets": [
+    {
+     "path": "Percussion/CELEBRATION - PERC.json",
+     "url": "Percussion-CELEBRATION-DL-Crunch-Kick-Tail.r1/Percussion/CELEBRATION%20-%20PERC.json",
+     "sha256": "deee2ce54c1b616bdf99e0824f0d1c909b66757666f3f2fa2090e01415ecccb6",
+     "size": 49145
+    }
+   ]
+  },
+  {
+   "id": "Percussion/SUGAR HONEY ICE TEA - DR Machine Tom (tonal)",
+   "rev": 1,
+   "src": "5900539af639e8cc59a553566d526e82464be406db9c4420bb6170d69d3eaa76",
+   "presets": [
+    {
+     "path": "Percussion/SUGAR HONEY ICE TEA - PERC.json",
+     "url": "Percussion-SUGAR-HONEY-ICE-TEA-DR-Machine-Tom-tonal.r1/Percussion/SUGAR%20HONEY%20ICE%20TEA%20-%20PERC.json",
+     "sha256": "a85191c908f1421659f9182bff964816690e46df4bf2c1fb11170d28d0403f65",
+     "size": 49152
+    }
+   ]
+  },
+  {
+   "id": "Plucks/CELEBRATION - PL Memory",
+   "rev": 1,
+   "src": "18d90a9e59e940743794084f9d1ff0e3bdcb057161cdf8a82f0d1d3422a9eb91",
+   "presets": [
+    {
+     "path": "Plucks/CELEBRATION - PLUCK.json",
+     "url": "Plucks-CELEBRATION-PL-Memory.r1/Plucks/CELEBRATION%20-%20PLUCK.json",
+     "sha256": "c8ab7b93bae01b46b967963f62527ca98cc98fec4e68f3dd2bbbb04afef8cb9f",
+     "size": 49095
+    }
+   ]
+  },
+  {
+   "id": "Plucks/Choppa Wont Miss - Pluck",
+   "rev": 1,
+   "src": "2c501f62e255b547e86c890e82ab2e3cf1a2a0c7016c11755ba02329e644fb66",
+   "presets": [
+    {
+     "path": "Plucks/Choppa Wont Miss - Pluck.json",
+     "url": "Plucks-Choppa-Wont-Miss-Pluck.r1/Plucks/Choppa%20Wont%20Miss%20-%20Pluck.json",
+     "sha256": "bade0e69c70da019a573f7f87cc275327461f22737ff5ef71d671cd4792ba20d",
+     "size": 49104
+    }
+   ]
+  },
+  {
+   "id": "Plucks/Gimme More - Pluck",
+   "rev": 1,
+   "src": "f334d6a96f8ce4087297d21c16398dacfb632cf36f8a6700f90b29477ca0b7c7",
+   "pack": {
+    "url": "Plucks-Gimme-More-Pluck.r1.fspack",
+    "sha256": "c91e6bc5b12bdf9ebb53671de5a1f4bd6178c422e1da269e82e2996f6dc60863",
+    "size": 46425245
+   },
+   "presets": [
+    {
+     "path": "Plucks/Gimme More - Pluck.json",
+     "url": "Plucks-Gimme-More-Pluck.r1/Plucks/Gimme%20More%20-%20Pluck.json",
+     "sha256": "2aedd3221955eb6da2c8a1095ddd22f0bd57224ae7885fafcf9e95c6461acb2e",
+     "size": 49087
+    }
+   ]
+  },
+  {
+   "id": "Plucks/It's Me - PL Magic Harp",
+   "rev": 1,
+   "src": "1fb77d7547acc0c42e336f5e6b0bd2401226631c465a640c48a92900eaf45d49",
+   "presets": [
+    {
+     "path": "Plucks/It's Me - PLUCK.json",
+     "url": "Plucks-It-s-Me-PL-Magic-Harp.r1/Plucks/It%27s%20Me%20-%20PLUCK.json",
+     "sha256": "f57a3786528ef5b8e003a8bb0360a99b0fd496b41ccbacc89fa60cc2f857bfd1",
+     "size": 49085
+    }
+   ]
+  },
+  {
+   "id": "Plucks/Lotus - pluck",
+   "rev": 1,
+   "src": "787fdf4a7532c13e80a4f942b341cff6d51a940f436f96ce2cd284b348f06109",
+   "presets": [
+    {
+     "path": "Plucks/Lotus - Pluck.json",
+     "url": "Plucks-Lotus-pluck.r1/Plucks/Lotus%20-%20Pluck.json",
+     "sha256": "5306b52c638ad32fe2b79b8be0fc1c7340c8bdd113a564b9d97ed265d31de6c5",
+     "size": 49062
+    }
+   ]
+  },
+  {
+   "id": "Plucks/Me N My Kup - Pluck",
+   "rev": 1,
+   "src": "1536a33b685138c785f087acc2ffe55268735b3ff094feac665f7861055082ff",
+   "presets": [
+    {
+     "path": "Plucks/Me N My Kup - Pluck.json",
+     "url": "Plucks-Me-N-My-Kup-Pluck.r1/Plucks/Me%20N%20My%20Kup%20-%20Pluck.json",
+     "sha256": "9e6b9d3e6f33cad9aa359c52d108cabf92afa96f24cfbb4c642179ec58c0fe03",
+     "size": 49086
+    }
+   ]
+  },
+  {
+   "id": "Plucks/Noble - Pluck",
+   "rev": 1,
+   "src": "bb6a886620a8352f78305da25edaccad05a66bb954fc22687b97d1367d9ef9a7",
+   "presets": [
+    {
+     "path": "Plucks/Noble - Pluck.json",
+     "url": "Plucks-Noble-Pluck.r1/Plucks/Noble%20-%20Pluck.json",
+     "sha256": "d0668047af16f20526e8e614f2d29eb244a0f1d4ccf24e580ee9bdb379edd978",
+     "size": 49064
+    }
+   ]
+  },
+  {
+   "id": "Plucks/Paranoid - Sine Pluck",
+   "rev": 1,
+   "src": "2397f8700786be29b30ed2db8363bad41b4e07a82eb58bcd2089cc91d81a459f",
+   "presets": [
+    {
+     "path": "Plucks/Paranoid - Pluck.json",
+     "url": "Plucks-Paranoid-Sine-Pluck.r1/Plucks/Paranoid%20-%20Pluck.json",
+     "sha256": "7f50099606a51cbb585fdd4355b2e092df23c8d18358872c9f5047fb9eef62cb",
+     "size": 49087
+    }
+   ]
+  },
+  {
+   "id": "Plucks/Place - Pluck",
+   "rev": 1,
+   "src": "bbf350f099807774a5118671123d1947de016fe591e50f306b6dee5f8ddd8690",
+   "presets": [
+    {
+     "path": "Plucks/Place - Pluck.json",
+     "url": "Plucks-Place-Pluck.r1/Plucks/Place%20-%20Pluck.json",
+     "sha256": "fc9b67b787f56e5c5a9fad2c3233ce283d9e1984303438d0ffc241b358f5e626",
+     "size": 49071
+    }
+   ]
+  },
+  {
+   "id": "Plucks/Pull Up - Pluck",
+   "rev": 1,
+   "src": "580e04c97b81d15def3531601442692948c664b3fde4ba03d09b49797150f782",
+   "presets": [
+    {
+     "path": "Plucks/Pull Up - Pluck.json",
+     "url": "Plucks-Pull-Up-Pluck.r1/Plucks/Pull%20Up%20-%20Pluck.json",
+     "sha256": "af676cfcfe768074cfb7732ec712843e141596b3b5396170dcafff9b37ca8616",
+     "size": 49073
+    }
+   ]
+  },
+  {
+   "id": "Plucks/SUGAR HONEY ICE TEA - PL Dream Phonk",
+   "rev": 1,
+   "src": "9e310572753beecedfdc55bb5fa6320c9919546dd821073ba1f4ca5474791ed7",
+   "presets": [
+    {
+     "path": "Plucks/SUGAR HONEY ICE TEA - PLUCK.json",
+     "url": "Plucks-SUGAR-HONEY-ICE-TEA-PL-Dream-Phonk.r1/Plucks/SUGAR%20HONEY%20ICE%20TEA%20-%20PLUCK.json",
+     "sha256": "aed7fec092b5668be74e5a36648fde0de869054d193c62056e52af2859351a93",
+     "size": 49129
+    }
+   ]
+  },
+  {
+   "id": "Plucks/Show Me - Pluck",
+   "rev": 1,
+   "src": "9d6d05ac6a66b1028897b4160cb4d188ba6e6b725cb5a68b2e93d9f875ab6e13",
+   "presets": [
+    {
+     "path": "Plucks/Show Me - Pluck 1.json",
+     "url": "Plucks-Show-Me-Pluck.r1/Plucks/Show%20Me%20-%20Pluck%201.json",
+     "sha256": "774516cb8329acc563e7a964281eaeb813955bc073cf0cb1b7093e12eff07eee",
+     "size": 49073
+    }
+   ]
+  },
+  {
+   "id": "Plucks/Show Me - Pluck only top",
+   "rev": 1,
+   "src": "f8dc8339eb293b83def82d7fa0ad43637650c0e1b1a9c2f4d00767495f12ceb4",
+   "presets": [
+    {
+     "path": "Plucks/Show Me - Pluck 2.json",
+     "url": "Plucks-Show-Me-Pluck-only-top.r1/Plucks/Show%20Me%20-%20Pluck%202.json",
+     "sha256": "f86044214849147719b234c129980fe71b016a6f206953d6d7ed4482267dcad5",
+     "size": 49091
+    }
+   ]
+  },
+  {
+   "id": "Plucks/Talk - Pluck",
+   "rev": 1,
+   "src": "a649c51674801133569a863ff1e348d4702cad962e2c9d3fe0b2a5dc0e37eb85",
+   "presets": [
+    {
+     "path": "Plucks/Talk - Pluck.json",
+     "url": "Plucks-Talk-Pluck.r1/Plucks/Talk%20-%20Pluck.json",
+     "sha256": "257f5fa2b8ccf5b46c98ce7de5091d74f514697899f40a516cd24b10d5c714bc",
+     "size": 49059
+    }
+   ]
+  },
+  {
+   "id": "Plucks/Venetia - Pluck",
+   "rev": 1,
+   "src": "b817e3b9e2b924458e4b5043557b1133f166e39d613df419647b154c0fa98eb5",
+   "presets": [
+    {
+     "path": "Plucks/Venetia - Pluck.json",
+     "url": "Plucks-Venetia-Pluck.r1/Plucks/Venetia%20-%20Pluck.json",
+     "sha256": "f66272968f515f99e21067002c91db6ec2cdf792aef93cde97f595f123523115",
+     "size": 49076
+    }
+   ]
+  },
+  {
+   "id": "Strings/It's Me - ST Highline",
+   "rev": 1,
+   "src": "c93c0ff7e70478d8838d318dce71425ebbbaa63d9a9da454986f8f67fcbac8e2",
+   "presets": [
+    {
+     "path": "Strings/It's Me - STRING.json",
+     "url": "Strings-It-s-Me-ST-Highline.r1/Strings/It%27s%20Me%20-%20STRING.json",
+     "sha256": "bfc6ab0c3070b497f10c4d5e391442496e430293099d453a2faacd84b8e3682b",
+     "size": 49088
+    }
+   ]
+  },
+  {
+   "id": "Strings/Noble - String",
+   "rev": 1,
+   "src": "be112b0a98b67f49ec17ef57c95d2bbce494123df4fc5e732c52efb1877bced3",
+   "presets": [
+    {
+     "path": "Strings/Noble - String.json",
+     "url": "Strings-Noble-String.r1/Strings/Noble%20-%20String.json",
+     "sha256": "5dc7533957aa403b6ddd0203fa700cffa8ad32014f90dc41e4959e304b964c12",
+     "size": 49073
+    }
+   ]
+  },
+  {
+   "id": "Strings/Pull Up - Stringz",
+   "rev": 1,
+   "src": "6e511920430d70189c877f79e56121a255c454a563e18949f57fd8d57214b973",
+   "presets": [
+    {
+     "path": "Strings/Pull Up - String.json",
+     "url": "Strings-Pull-Up-Stringz.r1/Strings/Pull%20Up%20-%20String.json",
+     "sha256": "f2a494859cb3058a0c8835f01ad1d55111c50b25d1beaa0858a74cfbc7a535ab",
+     "size": 49084
+    }
+   ]
+  },
+  {
+   "id": "Strings/Ya Hit - String Pad",
+   "rev": 1,
+   "src": "425f28d2ae798b92261b78c3f1005a3aa558c212eee6bf9ea289be0f094081ba",
+   "presets": [
+    {
+     "path": "Strings/Ya Hit - String.json",
+     "url": "Strings-Ya-Hit-String-Pad.r1/Strings/Ya%20Hit%20-%20String.json",
+     "sha256": "a92ee81cef303fc69969cfad908a4c87b75cca9107da42775e649f6a2dce4fa5",
+     "size": 49084
+    }
+   ]
+  },
+  {
+   "id": "Synths/CELEBRATION - SYN Tension",
+   "rev": 1,
+   "src": "979af8124249ab2bd105a169253a42d2e4b907901a652c42e205cd4313138691",
+   "presets": [
+    {
+     "path": "Synths/CELEBRATION - SYNTH.json",
+     "url": "Synths-CELEBRATION-SYN-Tension.r1/Synths/CELEBRATION%20-%20SYNTH.json",
+     "sha256": "cd49f3eb6025a1e010030d7b73d363f11d5049f28254bb7f1f6c0796c51bf89f",
+     "size": 49098
+    }
+   ]
+  },
+  {
+   "id": "Synths/Cali Man - Synth",
+   "rev": 1,
+   "src": "ac6c6bf804908332f7c0cf3acae7af5d332bd97d1c9cc932b6dfa1bad8d2eb34",
+   "presets": [
+    {
+     "path": "Synths/Cali Man - Synth.json",
+     "url": "Synths-Cali-Man-Synth.r1/Synths/Cali%20Man%20-%20Synth.json",
+     "sha256": "54d3c73f1bb9538f580a8a3080e8e30d69ee8819a3c06640305452772ebe5109",
+     "size": 49074
+    }
+   ]
+  },
+  {
+   "id": "Synths/Come N Go - Synth",
+   "rev": 1,
+   "src": "20118e6ea828a1224aee0cc9b51e20a13243e8f69df1bcc8cb1a553eca766e8a",
+   "presets": [
+    {
+     "path": "Synths/Come N Go - Synth.json",
+     "url": "Synths-Come-N-Go-Synth.r1/Synths/Come%20N%20Go%20-%20Synth.json",
+     "sha256": "a7a034f65f8c1f9baa18c12c63d27f48363e2f9f94f26a252e8038a0b22437e8",
+     "size": 49073
+    }
+   ]
+  },
+  {
+   "id": "Synths/Countup - Synth",
+   "rev": 1,
+   "src": "4f44429f8d6bbec197f4768de8b22a35a344aef387e86aec3577bf729a2dab14",
+   "presets": [
+    {
+     "path": "Synths/Countup - Synth.json",
+     "url": "Synths-Countup-Synth.r1/Synths/Countup%20-%20Synth.json",
+     "sha256": "568dae9cebba15b0977febb4df949802cc8f323aa73770e2cd75ee4e0f0e0d88",
+     "size": 49067
+    }
+   ]
+  },
+  {
+   "id": "Synths/Cry For Me - Synth",
+   "rev": 1,
+   "src": "4369e764aefa1484016d08ee4313ad1e6902f8f89933496acafa3ab68b9f4b07",
+   "presets": [
+    {
+     "path": "Synths/Cry For Me - Synth.json",
+     "url": "Synths-Cry-For-Me-Synth.r1/Synths/Cry%20For%20Me%20-%20Synth.json",
+     "sha256": "6444c3343203d0a1ddd6cca5505d87568f067d5d7f62028842451cd4f40e6ea1",
+     "size": 49082
+    }
+   ]
+  },
+  {
+   "id": "Synths/Double - Main Synth",
+   "rev": 1,
+   "src": "2077cdf657c95e8cad60c1a91ead2205b15f8e7341bdcae4c0a595eaf5bfbbea",
+   "presets": [
+    {
+     "path": "Synths/Double - Synth.json",
+     "url": "Synths-Double-Main-Synth.r1/Synths/Double%20-%20Synth.json",
+     "sha256": "9b42d1b0797235812c1b0764ce37a2ada91dafd2807c651c5ff072e1ab7d2aa5",
+     "size": 49074
+    }
+   ]
+  },
+  {
+   "id": "Synths/Feeling - Synth One Shot",
+   "rev": 1,
+   "src": "c091a35039618fd00a425f4dbef96fe9af682fb2bada4f2b488f2f9af373c507",
+   "presets": [
+    {
+     "path": "Synths/Feeling - Synth.json",
+     "url": "Synths-Feeling-Synth-One-Shot.r1/Synths/Feeling%20-%20Synth.json",
+     "sha256": "1e9d43cb0b4f41f83447109267848b4907436ac9e3239528806c4a64ebd13520",
+     "size": 49091
+    }
+   ]
+  },
+  {
+   "id": "Synths/HARDY BOYS - Synth One Shot",
+   "rev": 1,
+   "src": "24db4d23861bde23643a52f7b351375c2ffe47c4b00ede30419d147dc598caf7",
+   "presets": [
+    {
+     "path": "Synths/HARDY BOYS - Synth.json",
+     "url": "Synths-HARDY-BOYS-Synth-One-Shot.r1/Synths/HARDY%20BOYS%20-%20Synth.json",
+     "sha256": "d82f0524f4f2b2c8cf0f8f79e91b146458988258123939da80301f0699dee098",
+     "size": 49094
+    }
+   ]
+  },
+  {
+   "id": "Synths/It's Me - SYN Electric Air",
+   "rev": 1,
+   "src": "9e0d29041077d0815c17cc56c728f53a796fcf91bdd90ac7687ea9268d6bf192",
+   "presets": [
+    {
+     "path": "Synths/It's Me - SYNTH 2.json",
+     "url": "Synths-It-s-Me-SYN-Electric-Air.r1/Synths/It%27s%20Me%20-%20SYNTH%202.json",
+     "sha256": "2055ddce1a4f85271c65587bfdf5f2f309d409b9fd1bdcbdd22cf6b426049cbf",
+     "size": 49092
+    }
+   ]
+  },
+  {
+   "id": "Synths/Jersey - Future",
+   "rev": 1,
+   "src": "36acc082b523f75cf9a8c32bd618e8d3e71fc733c5673e4063ba3fa76f0d8f40",
+   "presets": [
+    {
+     "path": "Synths/Jersey - Synth.json",
+     "url": "Synths-Jersey-Future.r1/Synths/Jersey%20-%20Synth.json",
+     "sha256": "35554a5b616aaa13c84ad1166d14095acf02f339355557e8ea62c3b0420ba12d",
+     "size": 49068
+    }
+   ]
+  },
+  {
+   "id": "Synths/Jus Better - Synth 2",
+   "rev": 1,
+   "src": "7bb26be9589fccfc969a09c3fccb87968733ec38346a1acb7a4da2cfacc21ca1",
+   "presets": [
+    {
+     "path": "Synths/Jus Better - Synth.json",
+     "url": "Synths-Jus-Better-Synth-2.r1/Synths/Jus%20Better%20-%20Synth.json",
+     "sha256": "e6c2ac13964f4c48587c467937742d755b0a294a8b30c4138c57a4e73dbb1243",
+     "size": 49080
+    }
+   ]
+  },
+  {
+   "id": "Synths/KIDS - Synth",
+   "rev": 1,
+   "src": "c0817d9f136a54fec53f57dd455295391abaec0b7b98b996627c0bbd2fd01c45",
+   "presets": [
+    {
+     "path": "Synths/KIDS - Synth.json",
+     "url": "Synths-KIDS-Synth.r1/Synths/KIDS%20-%20Synth.json",
+     "sha256": "a41c3e566a5d450a377807e61739fb0860a45b738c3552309d28bdb3d7f4a479",
+     "size": 49058
+    }
+   ]
+  },
+  {
+   "id": "Synths/Me N My Kup - Main Synth",
+   "rev": 1,
+   "src": "5a6c5975ef60ab48ea198857ac9daa47729d72f24d68a0ca0e4d0a868af18611",
+   "presets": [
+    {
+     "path": "Synths/Me N My Kup - Synth 1.json",
+     "url": "Synths-Me-N-My-Kup-Main-Synth.r1/Synths/Me%20N%20My%20Kup%20-%20Synth%201.json",
+     "sha256": "e0882ee02f568858d67a3f842f331ba9bff812154ef3166d8fe0a79780787547",
+     "size": 49097
+    }
+   ]
+  },
+  {
+   "id": "Synths/Me N My Kup - Saw",
+   "rev": 1,
+   "src": "11312c5178a3df4adb0c3fbbbd85a5e004be9969bbe176bf8a53ee22aff69b74",
+   "presets": [
+    {
+     "path": "Synths/Me N My Kup - Synth 2.json",
+     "url": "Synths-Me-N-My-Kup-Saw.r1/Synths/Me%20N%20My%20Kup%20-%20Synth%202.json",
+     "sha256": "c403380f4a3dfce74605696f3833f9ddcc939f5d82992ff20da1ac17f00c0284",
+     "size": 49083
+    }
+   ]
+  },
+  {
+   "id": "Synths/Me N My Kup - Supersaw 2",
+   "rev": 1,
+   "src": "b9ed246b2e6c6a03841f3ea32a67108a001719e146e98f726007e3034313e49b",
+   "presets": [
+    {
+     "path": "Synths/Me N My Kup - Synth 3.json",
+     "url": "Synths-Me-N-My-Kup-Supersaw-2.r1/Synths/Me%20N%20My%20Kup%20-%20Synth%203.json",
+     "sha256": "6c4d2a09989bbc0153409b23188c3195ada5e6f25e019c66992157e222552498",
+     "size": 49097
+    }
+   ]
+  },
+  {
+   "id": "Synths/Mist - Synth",
+   "rev": 1,
+   "src": "888a8871fb197a01b2e65ad67ff3943efec8baa5232d473977d8c495bf2a1067",
+   "presets": [
+    {
+     "path": "Synths/Mist - Synth.json",
+     "url": "Synths-Mist-Synth.r1/Synths/Mist%20-%20Synth.json",
+     "sha256": "350994cabe213e345b95d1f1d92b9ff289576b38707c3a228aa546a14a7aea44",
+     "size": 49062
+    }
+   ]
+  },
+  {
+   "id": "Synths/Montagem Bailao Synth",
+   "rev": 1,
+   "src": "44834a3dbd3331e189808f4c26c409730f68549db844b3b0d996d0e5807d35ae",
+   "presets": [
+    {
+     "path": "Synths/Montagem Bailao - Synth.json",
+     "url": "Synths-Montagem-Bailao-Synth.r1/Synths/Montagem%20Bailao%20-%20Synth.json",
+     "sha256": "8d738b8bbe9ea940d15abd6db4873fc4c1df944f18ffca55e69a6b150b90ae38",
+     "size": 49087
+    }
+   ]
+  },
+  {
+   "id": "Synths/Montagem Xonada - Montagem Xonada Drop Synth",
+   "rev": 1,
+   "src": "e0608c3e0203dfb68dd58618f94c9a9a5612f8516a6ab83c26a156de5f4375b1",
+   "presets": [
+    {
+     "path": "Synths/Montagem Xonada - Synth.json",
+     "url": "Synths-Montagem-Xonada-Montagem-Xonada-Drop-Synth.r1/Synths/Montagem%20Xonada%20-%20Synth.json",
+     "sha256": "1a809bf8f347ec89ac642b09fe632f332b389301e214f0c085dd94dc93bf6052",
+     "size": 49133
+    }
+   ]
+  },
+  {
+   "id": "Synths/Off Tha Lot - Synth",
+   "rev": 1,
+   "src": "dae4e918539519711ee33a8c77821f1d4054a0f68a920dc521b1648ad67d4d79",
+   "presets": [
+    {
+     "path": "Synths/Off Tha Lot - Synth.json",
+     "url": "Synths-Off-Tha-Lot-Synth.r1/Synths/Off%20Tha%20Lot%20-%20Synth.json",
+     "sha256": "01c7ce4f67306a20dfa90bbf289ed8f6172dc848bc21a6e65b292bbd64f62e0c",
+     "size": 49079
+    }
+   ]
+  },
+  {
+   "id": "Synths/Over - Synth One Shot",
+   "rev": 1,
+   "src": "7d0ce8c4cf55279ddfdf4f6e1e47dba5431ebe958f15e25102a4ff8ef20811b0",
+   "presets": [
+    {
+     "path": "Synths/Over - Synth.json",
+     "url": "Synths-Over-Synth-One-Shot.r1/Synths/Over%20-%20Synth.json",
+     "sha256": "d45f03b5718e020b69bfb6b5e27667112e7e25d0ba9edfafdac22aeb3d2716a0",
+     "size": 49085
+    }
+   ]
+  },
+  {
+   "id": "Synths/Overseas - Overseas Background Synth",
+   "rev": 1,
+   "src": "a7d1b2cfc50ee8a2e6e26daca9c728bf11dccff2478acbb807d993176048f205",
+   "presets": [
+    {
+     "path": "Synths/Overseas - Synth 1.json",
+     "url": "Synths-Overseas-Overseas-Background-Synth.r1/Synths/Overseas%20-%20Synth%201.json",
+     "sha256": "526cd78a5a503a2f4a2a7f379060bfc6d8984e5dbf8b5773a231f8d406157ee6",
+     "size": 49118
+    }
+   ]
+  },
+  {
+   "id": "Synths/Overseas - Overseas Main Synth",
+   "rev": 1,
+   "src": "b6ae34cf3c6170ce653bc076db8bebc324fcd11a55200cc27191974e74680440",
+   "presets": [
+    {
+     "path": "Synths/Overseas - Synth 2.json",
+     "url": "Synths-Overseas-Overseas-Main-Synth.r1/Synths/Overseas%20-%20Synth%202.json",
+     "sha256": "cdaba23dced3006c3bdb5cc8b0afe07a5857513b598f7f5d42ca14c008df92bd",
+     "size": 49106
+    }
+   ]
+  },
+  {
+   "id": "Synths/Paranoid - Synth",
+   "rev": 1,
+   "src": "ba2cae09ef11cd49e727829914b9d95f09091eb8954251e9adabf2006cd97f45",
+   "presets": [
+    {
+     "path": "Synths/Paranoid - Synth.json",
+     "url": "Synths-Paranoid-Synth.r1/Synths/Paranoid%20-%20Synth.json",
+     "sha256": "aa0d3cd6f59df742077b2c61759d98bdf23a9fcd31d8e0bb496aa87e352da1af",
+     "size": 49076
+    }
+   ]
+  },
+  {
+   "id": "Synths/Phantom - Synth",
+   "rev": 1,
+   "src": "dc862be176bb801b405059888d22411f7143aa2ac6d4f3d2d5e0cea23b0d3f3c",
+   "presets": [
+    {
+     "path": "Synths/Phantom - Synth.json",
+     "url": "Synths-Phantom-Synth.r1/Synths/Phantom%20-%20Synth.json",
+     "sha256": "9077ff3a75403867442ec60fcbc6853fad73171aa3b0014b57eaf9050a86d253",
+     "size": 49071
+    }
+   ]
+  },
+  {
+   "id": "Synths/Place - Synth One Shot",
+   "rev": 1,
+   "src": "f95fbcfce1a083488615695e0cc37f647888134537f1051ca890d0f26b591ea7",
+   "presets": [
+    {
+     "path": "Synths/Place - Synth.json",
+     "url": "Synths-Place-Synth-One-Shot.r1/Synths/Place%20-%20Synth.json",
+     "sha256": "bd40b258911eba3f571cd61b6f5e28c83e67bc040a525afd3d6d0c9df2face4e",
+     "size": 49088
+    }
+   ]
+  },
+  {
+   "id": "Synths/Ran To Atlanta - Synth",
+   "rev": 1,
+   "src": "76147f729ec241225ca8c69769382d22241db83431d7a1269fb69e89ae194ad9",
+   "presets": [
+    {
+     "path": "Synths/Ran To Atlanta - Synth.json",
+     "url": "Synths-Ran-To-Atlanta-Synth.r1/Synths/Ran%20To%20Atlanta%20-%20Synth.json",
+     "sha256": "122dbd082c2577ecf1bbba8fd8136b7f69db09fa444ddaae0a3b61471b3ac89a",
+     "size": 49089
+    }
+   ]
+  },
+  {
+   "id": "Synths/SUGAR HONEY ICE TEA - SYN Pressure",
+   "rev": 1,
+   "src": "d0d19ffd755c2189d1195102ffdd882d4ea2e6837e2d408497e12a8ce6f8786b",
+   "presets": [
+    {
+     "path": "Synths/SUGAR HONEY ICE TEA - SYNTH 2.json",
+     "url": "Synths-SUGAR-HONEY-ICE-TEA-SYN-Pressure.r1/Synths/SUGAR%20HONEY%20ICE%20TEA%20-%20SYNTH%202.json",
+     "sha256": "7b9043a7c6290550c368d2d2036113fe036d3235ac55a0804b67f75d0b8b9846",
+     "size": 49126
+    }
+   ]
+  },
+  {
+   "id": "Synths/SUGAR HONEY ICE TEA - SYN Rave Signal",
+   "rev": 1,
+   "src": "152399908300721099ed9726e53b787e64c363a8ac305f99143b39bdb55c6dea",
+   "presets": [
+    {
+     "path": "Synths/SUGAR HONEY ICE TEA - SYNTH 3.json",
+     "url": "Synths-SUGAR-HONEY-ICE-TEA-SYN-Rave-Signal.r1/Synths/SUGAR%20HONEY%20ICE%20TEA%20-%20SYNTH%203.json",
+     "sha256": "fa4af87b7452c8f1566b4d41bf925dcbaca35e6a35297e5d6b8c80a63cd635f5",
+     "size": 49132
+    }
+   ]
+  },
+  {
+   "id": "Synths/SUGAR HONEY ICE TEA - SYN Rave Signal (edited)",
+   "rev": 1,
+   "src": "16e7c75abf2dc95f58dcba962577d7d3a2da5494f15ba517595d25a39c155783",
+   "presets": [
+    {
+     "path": "Synths/SUGAR HONEY ICE TEA - SYNTH 4.json",
+     "url": "Synths-SUGAR-HONEY-ICE-TEA-SYN-Rave-Signal-edited.r1/Synths/SUGAR%20HONEY%20ICE%20TEA%20-%20SYNTH%204.json",
+     "sha256": "99c42609abadfdff69a2d8e049e20cdc9d54351e16e1cee3a9d6dc8c6c380cbf",
+     "size": 49150
+    }
+   ]
+  },
+  {
+   "id": "Synths/SUGAR HONEY ICE TEA - SYN mini pulse",
+   "rev": 1,
+   "src": "af4efd61a4fb7989b6e6550b1a19de8c0d624663d990b4c6b9c9d6e3fd38f860",
+   "presets": [
+    {
+     "path": "Synths/SUGAR HONEY ICE TEA - SYNTH 1.json",
+     "url": "Synths-SUGAR-HONEY-ICE-TEA-SYN-mini-pulse.r1/Synths/SUGAR%20HONEY%20ICE%20TEA%20-%20SYNTH%201.json",
+     "sha256": "a7d460e916205e4edb82be5eb219d756ca56248a359a98e309b1454ae21ada0c",
+     "size": 49130
+    }
+   ]
+  },
+  {
+   "id": "Synths/Skeleton - Synth",
+   "rev": 1,
+   "src": "6d950615326b89adba8907fdd6c486b1665a0348d5471ba3064201288a7eadda",
+   "presets": [
+    {
+     "path": "Synths/Skeleton - Synth.json",
+     "url": "Synths-Skeleton-Synth.r1/Synths/Skeleton%20-%20Synth.json",
+     "sha256": "74eaf3d4f4923cabeef7bc53b5144bc26359d704a7c22fa09b71ed7c5d42cb2f",
+     "size": 49079
+    }
+   ]
+  },
+  {
+   "id": "Synths/Supido - Synth",
+   "rev": 1,
+   "src": "dd06bf7213a737c78cbace4d41b4782645378651a7afad287323bea6f1d1b1f6",
+   "presets": [
+    {
+     "path": "Synths/Supido - Synth.json",
+     "url": "Synths-Supido-Synth.r1/Synths/Supido%20-%20Synth.json",
+     "sha256": "df3c304ac6b6e355f0598acf57c47f9a43e9dcfb10c2e191383874dd31ef5cc1",
+     "size": 49065
+    }
+   ]
+  },
+  {
+   "id": "Synths/Taliban - Synth",
+   "rev": 1,
+   "src": "03dc362963472a578932ab98c0d0fcd12624ec1b4092d89870a215db8dd6bdf6",
+   "presets": [
+    {
+     "path": "Synths/Taliban - Synth.json",
+     "url": "Synths-Taliban-Synth.r1/Synths/Taliban%20-%20Synth.json",
+     "sha256": "701455f856cee3b2e7670a367ca0c29ab15efb0a89c61ecb582eae0fe881bde3",
+     "size": 49067
+    }
+   ]
+  },
+  {
+   "id": "Synths/Talk - Synth",
+   "rev": 1,
+   "src": "edd914c128cfcdadb0cfebb79c049b31f3ff038b22614398ba532fcfa9128a9e",
+   "presets": [
+    {
+     "path": "Synths/Talk - Synth.json",
+     "url": "Synths-Talk-Synth.r1/Synths/Talk%20-%20Synth.json",
+     "sha256": "c846ae52d0970a414ba1a82ed6fb087fa71ec79f4961d3fa9dac99e306329771",
+     "size": 49058
+    }
+   ]
+  },
+  {
+   "id": "Synths/Wasted - Synth",
+   "rev": 1,
+   "src": "b3a4a6b6817839f393f82edf15b3f7edabcfdee90e4e9988c7cfc41d5ac1d3e5",
+   "presets": [
+    {
+     "path": "Synths/Wasted - Synth.json",
+     "url": "Synths-Wasted-Synth.r1/Synths/Wasted%20-%20Synth.json",
+     "sha256": "8dc7ffd0e01c58864ebcb8a230e7c191313b2ec0600e1b9ffa8390d4d2478fd9",
+     "size": 49070
+    }
+   ]
+  },
+  {
+   "id": "Synths/Wat it Feel Lyke - Synth",
+   "rev": 1,
+   "src": "e7aa0330539c4aeb232730d3ca09e9db3a8f3087673ba6bddd272d7be0b3198f",
+   "presets": [
+    {
+     "path": "Synths/Wat it Feel Lyke - Synth.json",
+     "url": "Synths-Wat-it-Feel-Lyke-Synth.r1/Synths/Wat%20it%20Feel%20Lyke%20-%20Synth.json",
+     "sha256": "5d73c32c3cbc3404e2ec441a72705436bca26adfeb9118ea1fa20861da1cd44d",
+     "size": 49094
+    }
+   ]
+  },
+  {
+   "id": "Synths/XXL cypher - Synth",
+   "rev": 1,
+   "src": "afeb77a5b259c90ab1efc2b66e7a186c91bf095151dd48915004aebaa5bb7e44",
+   "presets": [
+    {
+     "path": "Synths/XXL cypher - Synth.json",
+     "url": "Synths-XXL-cypher-Synth.r1/Synths/XXL%20cypher%20-%20Synth.json",
+     "sha256": "38f7bc0dd45937be0bc8851d72c2dee9cd97c2c6ead829b82392eb72c1c61113",
+     "size": 49075
+    }
+   ]
+  },
+  {
+   "id": "Synths/You're Under Arrest - SYN Crunchy Saw",
+   "rev": 1,
+   "src": "1d8f8a1b83c9407fa4b0af61c4478f9dbfb006d905ddb0bde8a43fbf033b4c17",
+   "presets": [
+    {
+     "path": "Synths/You're Under Arrest - SYNTH 1.json",
+     "url": "Synths-You-re-Under-Arrest-SYN-Crunchy-Saw.r1/Synths/You%27re%20Under%20Arrest%20-%20SYNTH%201.json",
+     "sha256": "d04b69bab82706fe1fd5e3426e026dd18556665ad231330460e64ca44be3b103",
+     "size": 49126
+    }
+   ]
+  },
+  {
+   "id": "Synths/You're Under Arrest - SYN Digital Grrit",
+   "rev": 1,
+   "src": "ddfcd9f2907f833706d51d6aad644637465e54c0798bf0ed0dd87b3300b69c0e",
+   "presets": [
+    {
+     "path": "Synths/You're Under Arrest - SYNTH 2.json",
+     "url": "Synths-You-re-Under-Arrest-SYN-Digital-Grrit.r1/Synths/You%27re%20Under%20Arrest%20-%20SYNTH%202.json",
+     "sha256": "2043890156a9aa3c738a81bead250a1d96d0599cf7b4ee33b6c4e2dbd057265f",
+     "size": 49130
+    }
+   ]
+  },
+  {
+   "id": "Synths/You're Under Arrest - SYN Fifth Layer",
+   "rev": 1,
+   "src": "da320178abdfa0bcb9ca0f707f72bb83230573b60830012e189e8b90bfa2f77c",
+   "presets": [
+    {
+     "path": "Synths/You're Under Arrest - SYNTH 3.json",
+     "url": "Synths-You-re-Under-Arrest-SYN-Fifth-Layer.r1/Synths/You%27re%20Under%20Arrest%20-%20SYNTH%203.json",
+     "sha256": "11728489b40ccda50b98886cb04fd2cf45eb0e8b37374588842de34cd446b1c9",
+     "size": 49126
+    }
+   ]
+  },
+  {
+   "id": "Synths/You're Under Arrest - SYN S-Saw Mix",
+   "rev": 1,
+   "src": "670b8c62c0d99f3f987a578af2c472f7de2f02cc6f02f5255fc3ca9a54085f57",
+   "presets": [
+    {
+     "path": "Synths/You're Under Arrest - SYNTH 4.json",
+     "url": "Synths-You-re-Under-Arrest-SYN-S-Saw-Mix.r1/Synths/You%27re%20Under%20Arrest%20-%20SYNTH%204.json",
+     "sha256": "5e941b1fd488e2c98d3a947a79d24a19ca82350fd68aaf69ebdd8a3ca85c2ac6",
+     "size": 49122
+    }
+   ]
+  },
+  {
+   "id": "Vocals/CELEBRATION - VO Ritual",
+   "rev": 1,
+   "src": "9706e3e227b9872c259b54192c812a6edb356d16fa109327ff79a127f4e31d62",
+   "presets": [
+    {
+     "path": "Vocals/CELEBRATION - CHOIR.json",
+     "url": "Vocals-CELEBRATION-VO-Ritual.r1/Vocals/CELEBRATION%20-%20CHOIR.json",
+     "sha256": "ff22f744b9a627c9dbf113d8c520f6de592ec2eb5874a58aa57e7e95e27bbcdc",
+     "size": 49095
+    }
+   ]
+  },
+  {
+   "id": "Vocals/Come N Go - Choir",
+   "rev": 1,
+   "src": "b2e3d10a150cc70ad24bcb589b86973d057f021b99883b315c9de2dfa438766c",
+   "presets": [
+    {
+     "path": "Vocals/Come N Go - Choir.json",
+     "url": "Vocals-Come-N-Go-Choir.r1/Vocals/Come%20N%20Go%20-%20Choir.json",
+     "sha256": "cf8beab8f10b444117465aea93a3a59956fae4c1bc06363c407232b37ebc6ca4",
+     "size": 49074
+    }
+   ]
+  },
+  {
+   "id": "Vocals/It's Me - VO It's Me",
+   "rev": 1,
+   "src": "e49dca9268d48c3a7d431c8de634135c68b8ea28e07da65c412981d057277b7b",
+   "presets": [
+    {
+     "path": "Vocals/It's Me - CHOIR 1.json",
+     "url": "Vocals-It-s-Me-VO-It-s-Me.r1/Vocals/It%27s%20Me%20-%20CHOIR%201.json",
+     "sha256": "c6dad1c13d11cf55fdba68266142d1a040c749b9c60bfdfbe430cfeeee105176",
+     "size": 49081
+    }
+   ]
+  },
+  {
+   "id": "Vocals/It's Me - VO Loyal Crowd",
+   "rev": 1,
+   "src": "cc4fc4a9f8bd6a398d9f81f155e5a3b5805e1370a8811580ea41ead3c762a51d",
+   "presets": [
+    {
+     "path": "Vocals/It's Me - CHOIR 2.json",
+     "url": "Vocals-It-s-Me-VO-Loyal-Crowd.r1/Vocals/It%27s%20Me%20-%20CHOIR%202.json",
+     "sha256": "7e46675a427e86b442f87086845a0bc6afb52b4442224780237405e3058f16a8",
+     "size": 49089
     }
    ]
   }
