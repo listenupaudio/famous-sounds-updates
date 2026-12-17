@@ -1840,6 +1840,24 @@
    ]
   },
   {
+   "id": "Percussion/Rottweiler - Cowbell",
+   "rev": 1,
+   "src": "26f7b21452996e5a8748597a9f4201e9b0fa2356d774d8edfef948fc9f6959e4",
+   "pack": {
+    "url": "Percussion-Rottweiler-Cowbell.r1.fspack",
+    "sha256": "dfe4affb208135e7675828d98e1b3c4453231f8df4cc2cad6d3c001030c0cc5e",
+    "size": 18430765
+   },
+   "presets": [
+    {
+     "path": "Percussion/Rottweiler - Cowbell.json",
+     "url": "Percussion-Rottweiler-Cowbell.r1/Percussion/Rottweiler%20-%20Cowbell.json",
+     "sha256": "a80bad095c41f78335a666ed86e14e12afde16196e860382b8db7c0ea1b19bd9",
+     "size": 49093
+    }
+   ]
+  },
+  {
    "id": "Percussion/SUGAR HONEY ICE TEA - DR Machine Tom (tonal)",
    "rev": 1,
    "src": "5900539af639e8cc59a553566d526e82464be406db9c4420bb6170d69d3eaa76",
@@ -2439,6 +2457,24 @@
      "url": "Synths-Ran-To-Atlanta-Synth.r1/Synths/Ran%20To%20Atlanta%20-%20Synth.json",
      "sha256": "122dbd082c2577ecf1bbba8fd8136b7f69db09fa444ddaae0a3b61471b3ac89a",
      "size": 49089
+    }
+   ]
+  },
+  {
+   "id": "Synths/Rottweiler - Synth",
+   "rev": 1,
+   "src": "37eb32c7eeff508937f10c83d608c87868c244cb4f54ab9410096a85aabc2cac",
+   "pack": {
+    "url": "Synths-Rottweiler-Synth.r1.fspack",
+    "sha256": "dae2af3af17a86eb57036579ef0e6d7e96292168f3956c84cec7a1d8297e9140",
+    "size": 59865493
+   },
+   "presets": [
+    {
+     "path": "Synths/Rottweiler - Synth.json",
+     "url": "Synths-Rottweiler-Synth.r1/Synths/Rottweiler%20-%20Synth.json",
+     "sha256": "7139da7073c2b78fcd5f39d714b234e8970bfdb9c9d30fc8e09894031350caa9",
+     "size": 49079
     }
    ]
   },
