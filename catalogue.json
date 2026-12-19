@@ -2724,6 +2724,129 @@
      "size": 49089
     }
    ]
+  },
+  {
+   "id": "Bells/Yosemite - Glass Bell",
+   "rev": 1,
+   "src": "3fe29f08c9ae80f4d819e2eb5e851f616dd04215e36643c9e705941da8bbb5ac",
+   "pack": {
+    "url": "Bells-Yosemite-Glass-Bell.r1.fspack",
+    "sha256": "6cd5f3b04bd9cf373b92849ef76a069051fdfd29326a8446fc6fc074515200de",
+    "size": 10921072
+   },
+   "presets": [
+    {
+     "path": "Bells/Yosemite - Glass Bell.json",
+     "url": "Bells-Yosemite-Glass-Bell.r1/Bells/Yosemite%20-%20Glass%20Bell.json",
+     "sha256": "1dec61c5a37b37c569536a14bfa5f092f7843f49dc4167f9e2d46e63dfb84682",
+     "size": 49118
+    }
+   ]
+  },
+  {
+   "id": "Flutes/Stargazing - Flute",
+   "rev": 1,
+   "src": "5092ad3bc9fcbc77a8e482fe4c386b963308e57304a357c9f20d8650d42bd63a",
+   "pack": {
+    "url": "Flutes-Stargazing-Flute.r1.fspack",
+    "sha256": "f6142bb280aa9b4d39703180e4e1ecc28ccb7b630d1161b2d5295379f8d5735e",
+    "size": 38952190
+   },
+   "presets": [
+    {
+     "path": "Flutes/Stargazing - Flute.json",
+     "url": "Flutes-Stargazing-Flute.r1/Flutes/Stargazing%20-%20Flute.json",
+     "sha256": "d1957bd720e4718cb882faddc8d206b2bac3503171b4064608537a8d47170cf6",
+     "size": 49119
+    }
+   ]
+  },
+  {
+   "id": "Flutes/Yosemite - Cane Flute",
+   "rev": 1,
+   "src": "c5be7ad8ce3acf8f0f497cc371e6f40c260a4372c3633d80e002f6f503b1145b",
+   "pack": {
+    "url": "Flutes-Yosemite-Cane-Flute.r1.fspack",
+    "sha256": "02d5d39fb79c384a18749bc7c64c9f810d406ed12889e2ecf7d7a0a8ef9eaf0a",
+    "size": 47280674
+   },
+   "presets": [
+    {
+     "path": "Flutes/Yosemite - Cane Flute.json",
+     "url": "Flutes-Yosemite-Cane-Flute.r1/Flutes/Yosemite%20-%20Cane%20Flute.json",
+     "sha256": "cabae2a8e24ad5a365dfc84ec7e28379ea5e746c1bec204b330673a523139afd",
+     "size": 49120
+    }
+   ]
+  },
+  {
+   "id": "Guitars/Yosemite - Cedar Guitar",
+   "rev": 1,
+   "src": "388bf90fca3c6434168e3e9ab3335523085e0cefa5826a6bf47e1a46b26cde40",
+   "pack": {
+    "url": "Guitars-Yosemite-Cedar-Guitar.r1.fspack",
+    "sha256": "b4c54127d72a31eac07b8b4732b774a69fe3d13ea32c46cc37681c5900e853a4",
+    "size": 67190956
+   },
+   "presets": [
+    {
+     "path": "Guitars/Yosemite - Cedar Guitar.json",
+     "url": "Guitars-Yosemite-Cedar-Guitar.r1/Guitars/Yosemite%20-%20Cedar%20Guitar.json",
+     "sha256": "56bff8fc54d28c2e3102d5ec110d5c65f53af6b75b70c8f7666ffaf948d59d2f",
+     "size": 49128
+    }
+   ]
+  },
+  {
+   "id": "Guitars/Yosemite - Steel Guitar",
+   "rev": 1,
+   "src": "7a72f2478e8b9e7fdbf6d8a8ae797443fea0742d1ed9976d21f7cf0ff5ceaf5e",
+   "pack": {
+    "url": "Guitars-Yosemite-Steel-Guitar.r1.fspack",
+    "sha256": "a82b54910689207a8c1b97c254e87f6601daf3873e35a6b3f23348e8f9494420",
+    "size": 60713907
+   },
+   "presets": [
+    {
+     "path": "Guitars/Yosemite - Steel Guitar.json",
+     "url": "Guitars-Yosemite-Steel-Guitar.r1/Guitars/Yosemite%20-%20Steel%20Guitar.json",
+     "sha256": "b4d26402cd089cf0cefddbbf642d89ad13f00d5e2fe4c274ad433e241709b04e",
+     "size": 49128
+    }
+   ]
+  },
+  {
+   "id": "Keys/Stargazing - Key",
+   "rev": 1,
+   "src": "91db2d8512f041dbae0007055bd7b5444846b3185682388570d57d7bb7a72551",
+   "pack": {
+    "url": "Keys-Stargazing-Key.r1.fspack",
+    "sha256": "851e1cb07de2077559a595ad7cfc2c1d09594e0880b35a8d64175620ea254ff6",
+    "size": 42795616
+   },
+   "presets": [
+    {
+     "path": "Keys/Stargazing - Key.json",
+     "url": "Keys-Stargazing-Key.r1/Keys/Stargazing%20-%20Key.json",
+     "sha256": "52655232730701bb654c3bf9a2acd0a3d8be52a7f305df1c98e7c1cb8d14a353",
+     "size": 49108
+    }
+   ]
+  },
+  {
+   "id": "_replaced",
+   "rev": 1,
+   "src": "941244f4a3a0b061192abbba3e9cd830063afc538650d89b28ad4740728e8b52",
+   "hide": {
+    "sounds": [
+     "Bells/Yosemite - Bell",
+     "Flutes/Yosemite - Flute"
+    ],
+    "presets": [
+     "Bells/Yosemite - Bell.json",
+     "Flutes/Yosemite - Flute.json"
+    ]
+   }
   }
  ]
 }
