@@ -2727,19 +2727,19 @@
   },
   {
    "id": "Bells/Yosemite - Glass Bell",
-   "rev": 1,
-   "src": "3fe29f08c9ae80f4d819e2eb5e851f616dd04215e36643c9e705941da8bbb5ac",
+   "rev": 2,
+   "src": "0a0de9a540ec4ba272fe496a91825721c7c2f373db03d54175b1b2a47a39a316",
    "pack": {
-    "url": "Bells-Yosemite-Glass-Bell.r1.fspack",
-    "sha256": "6cd5f3b04bd9cf373b92849ef76a069051fdfd29326a8446fc6fc074515200de",
-    "size": 10921072
+    "url": "Bells-Yosemite-Glass-Bell.r2.fspack",
+    "sha256": "9a8bdd303e61c3e6c6b635351c0e83b9fcdd417610736269dd878db76c3d0e0e",
+    "size": 935013
    },
    "presets": [
     {
      "path": "Bells/Yosemite - Glass Bell.json",
-     "url": "Bells-Yosemite-Glass-Bell.r1/Bells/Yosemite%20-%20Glass%20Bell.json",
-     "sha256": "1dec61c5a37b37c569536a14bfa5f092f7843f49dc4167f9e2d46e63dfb84682",
-     "size": 49118
+     "url": "Bells-Yosemite-Glass-Bell.r2/Bells/Yosemite%20-%20Glass%20Bell.json",
+     "sha256": "b2c448ffb8c6436a11e7f9a5c7696e30a0330063acd9cf9b578e22a92b90393e",
+     "size": 42279
     }
    ]
   },
@@ -2763,55 +2763,55 @@
   },
   {
    "id": "Flutes/Yosemite - Cane Flute",
-   "rev": 1,
-   "src": "c5be7ad8ce3acf8f0f497cc371e6f40c260a4372c3633d80e002f6f503b1145b",
+   "rev": 2,
+   "src": "89e393209b5db8f37a6f2ad51214b910eed7dd00c497263253f92c9ce07accf6",
    "pack": {
-    "url": "Flutes-Yosemite-Cane-Flute.r1.fspack",
-    "sha256": "02d5d39fb79c384a18749bc7c64c9f810d406ed12889e2ecf7d7a0a8ef9eaf0a",
-    "size": 47280674
+    "url": "Flutes-Yosemite-Cane-Flute.r2.fspack",
+    "sha256": "0e2e74313845003dd7243845006c2ad3e0a5119ebd4b4fd610ae4b13932f0040",
+    "size": 977633
    },
    "presets": [
     {
      "path": "Flutes/Yosemite - Cane Flute.json",
-     "url": "Flutes-Yosemite-Cane-Flute.r1/Flutes/Yosemite%20-%20Cane%20Flute.json",
-     "sha256": "cabae2a8e24ad5a365dfc84ec7e28379ea5e746c1bec204b330673a523139afd",
-     "size": 49120
+     "url": "Flutes-Yosemite-Cane-Flute.r2/Flutes/Yosemite%20-%20Cane%20Flute.json",
+     "sha256": "68fc412251e655da66c6cd5f247b7da5073719235f7781d7b764e96f983e2546",
+     "size": 42280
     }
    ]
   },
   {
    "id": "Guitars/Yosemite - Cedar Guitar",
-   "rev": 1,
-   "src": "388bf90fca3c6434168e3e9ab3335523085e0cefa5826a6bf47e1a46b26cde40",
+   "rev": 2,
+   "src": "2514cba44140c66ac544f97c62c73e35345f4b010ddee97fe76c4f1456e1f33d",
    "pack": {
-    "url": "Guitars-Yosemite-Cedar-Guitar.r1.fspack",
+    "url": "Guitars-Yosemite-Cedar-Guitar.r2.fspack",
     "sha256": "b4c54127d72a31eac07b8b4732b774a69fe3d13ea32c46cc37681c5900e853a4",
     "size": 67190956
    },
    "presets": [
     {
      "path": "Guitars/Yosemite - Cedar Guitar.json",
-     "url": "Guitars-Yosemite-Cedar-Guitar.r1/Guitars/Yosemite%20-%20Cedar%20Guitar.json",
-     "sha256": "56bff8fc54d28c2e3102d5ec110d5c65f53af6b75b70c8f7666ffaf948d59d2f",
-     "size": 49128
+     "url": "Guitars-Yosemite-Cedar-Guitar.r2/Guitars/Yosemite%20-%20Cedar%20Guitar.json",
+     "sha256": "77afb33622472b6c35496d83d18339372e2c103228c85a381d22a3d4a6036984",
+     "size": 42302
     }
    ]
   },
   {
    "id": "Guitars/Yosemite - Steel Guitar",
-   "rev": 1,
-   "src": "7a72f2478e8b9e7fdbf6d8a8ae797443fea0742d1ed9976d21f7cf0ff5ceaf5e",
+   "rev": 2,
+   "src": "38a9d09e7cdb38859c010c3df22e3f4f43482370fc8ee038e2c759f38b9357db",
    "pack": {
-    "url": "Guitars-Yosemite-Steel-Guitar.r1.fspack",
+    "url": "Guitars-Yosemite-Steel-Guitar.r2.fspack",
     "sha256": "a82b54910689207a8c1b97c254e87f6601daf3873e35a6b3f23348e8f9494420",
     "size": 60713907
    },
    "presets": [
     {
      "path": "Guitars/Yosemite - Steel Guitar.json",
-     "url": "Guitars-Yosemite-Steel-Guitar.r1/Guitars/Yosemite%20-%20Steel%20Guitar.json",
-     "sha256": "b4d26402cd089cf0cefddbbf642d89ad13f00d5e2fe4c274ad433e241709b04e",
-     "size": 49128
+     "url": "Guitars-Yosemite-Steel-Guitar.r2/Guitars/Yosemite%20-%20Steel%20Guitar.json",
+     "sha256": "7669460e020fc6dea89c026ce430d09736e7ee214fdf99fdf8c7b2703d5473dc",
+     "size": 42303
     }
    ]
   },
