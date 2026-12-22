@@ -461,6 +461,24 @@
    ]
   },
   {
+   "id": "Bells/Yosemite - Glass Bell",
+   "rev": 2,
+   "src": "0a0de9a540ec4ba272fe496a91825721c7c2f373db03d54175b1b2a47a39a316",
+   "pack": {
+    "url": "Bells-Yosemite-Glass-Bell.r2.fspack",
+    "sha256": "9a8bdd303e61c3e6c6b635351c0e83b9fcdd417610736269dd878db76c3d0e0e",
+    "size": 935013
+   },
+   "presets": [
+    {
+     "path": "Bells/Yosemite - Glass Bell.json",
+     "url": "Bells-Yosemite-Glass-Bell.r2/Bells/Yosemite%20-%20Glass%20Bell.json",
+     "sha256": "b2c448ffb8c6436a11e7f9a5c7696e30a0330063acd9cf9b578e22a92b90393e",
+     "size": 42279
+    }
+   ]
+  },
+  {
    "id": "Brass/ETA - Horn",
    "rev": 1,
    "src": "dc457560ce0b6c4a29d506b5876b1a2509de6c679251ab2908120a63c0456cc1",
@@ -708,6 +726,24 @@
    ]
   },
   {
+   "id": "Flutes/Stargazing - Flute",
+   "rev": 1,
+   "src": "5092ad3bc9fcbc77a8e482fe4c386b963308e57304a357c9f20d8650d42bd63a",
+   "pack": {
+    "url": "Flutes-Stargazing-Flute.r1.fspack",
+    "sha256": "f6142bb280aa9b4d39703180e4e1ecc28ccb7b630d1161b2d5295379f8d5735e",
+    "size": 38952190
+   },
+   "presets": [
+    {
+     "path": "Flutes/Stargazing - Flute.json",
+     "url": "Flutes-Stargazing-Flute.r1/Flutes/Stargazing%20-%20Flute.json",
+     "sha256": "d1957bd720e4718cb882faddc8d206b2bac3503171b4064608537a8d47170cf6",
+     "size": 49119
+    }
+   ]
+  },
+  {
    "id": "Flutes/Wat It Feel Lyke - Flute",
    "rev": 1,
    "src": "a0854a0b48b57decec5048d4f7930890698b8853b3fb7d34c69e505375173bbf",
@@ -717,6 +753,24 @@
      "url": "Flutes-Wat-It-Feel-Lyke-Flute.r1/Flutes/Wat%20It%20Feel%20Lyke%20-%20Flute.json",
      "sha256": "acbec4f48b08f38c2a2b3afd48437ae46884ed5cc06e2aa0dabbb2b651e818d4",
      "size": 49095
+    }
+   ]
+  },
+  {
+   "id": "Flutes/Yosemite - Cane Flute",
+   "rev": 2,
+   "src": "89e393209b5db8f37a6f2ad51214b910eed7dd00c497263253f92c9ce07accf6",
+   "pack": {
+    "url": "Flutes-Yosemite-Cane-Flute.r2.fspack",
+    "sha256": "0e2e74313845003dd7243845006c2ad3e0a5119ebd4b4fd610ae4b13932f0040",
+    "size": 977633
+   },
+   "presets": [
+    {
+     "path": "Flutes/Yosemite - Cane Flute.json",
+     "url": "Flutes-Yosemite-Cane-Flute.r2/Flutes/Yosemite%20-%20Cane%20Flute.json",
+     "sha256": "68fc412251e655da66c6cd5f247b7da5073719235f7781d7b764e96f983e2546",
+     "size": 42280
     }
    ]
   },
@@ -774,6 +828,42 @@
      "url": "Guitars-Shibuya-Guitar.r1/Guitars/Shibuya%20-%20Guitar.json",
      "sha256": "0ebd2a76d7d6d3275bb04af1cddb25a6653c755157ac82d69cb91981fd9cdb0a",
      "size": 49091
+    }
+   ]
+  },
+  {
+   "id": "Guitars/Yosemite - Cedar Guitar",
+   "rev": 2,
+   "src": "2514cba44140c66ac544f97c62c73e35345f4b010ddee97fe76c4f1456e1f33d",
+   "pack": {
+    "url": "Guitars-Yosemite-Cedar-Guitar.r2.fspack",
+    "sha256": "b4c54127d72a31eac07b8b4732b774a69fe3d13ea32c46cc37681c5900e853a4",
+    "size": 67190956
+   },
+   "presets": [
+    {
+     "path": "Guitars/Yosemite - Cedar Guitar.json",
+     "url": "Guitars-Yosemite-Cedar-Guitar.r2/Guitars/Yosemite%20-%20Cedar%20Guitar.json",
+     "sha256": "77afb33622472b6c35496d83d18339372e2c103228c85a381d22a3d4a6036984",
+     "size": 42302
+    }
+   ]
+  },
+  {
+   "id": "Guitars/Yosemite - Steel Guitar",
+   "rev": 2,
+   "src": "38a9d09e7cdb38859c010c3df22e3f4f43482370fc8ee038e2c759f38b9357db",
+   "pack": {
+    "url": "Guitars-Yosemite-Steel-Guitar.r2.fspack",
+    "sha256": "a82b54910689207a8c1b97c254e87f6601daf3873e35a6b3f23348e8f9494420",
+    "size": 60713907
+   },
+   "presets": [
+    {
+     "path": "Guitars/Yosemite - Steel Guitar.json",
+     "url": "Guitars-Yosemite-Steel-Guitar.r2/Guitars/Yosemite%20-%20Steel%20Guitar.json",
+     "sha256": "7669460e020fc6dea89c026ce430d09736e7ee214fdf99fdf8c7b2703d5473dc",
+     "size": 42303
     }
    ]
   },
@@ -910,6 +1000,24 @@
    ]
   },
   {
+   "id": "Keys/Stargazing - Key",
+   "rev": 1,
+   "src": "91db2d8512f041dbae0007055bd7b5444846b3185682388570d57d7bb7a72551",
+   "pack": {
+    "url": "Keys-Stargazing-Key.r1.fspack",
+    "sha256": "851e1cb07de2077559a595ad7cfc2c1d09594e0880b35a8d64175620ea254ff6",
+    "size": 42795616
+   },
+   "presets": [
+    {
+     "path": "Keys/Stargazing - Key.json",
+     "url": "Keys-Stargazing-Key.r1/Keys/Stargazing%20-%20Key.json",
+     "sha256": "52655232730701bb654c3bf9a2acd0a3d8be52a7f305df1c98e7c1cb8d14a353",
+     "size": 49108
+    }
+   ]
+  },
+  {
    "id": "Keys/Stay - Key",
    "rev": 1,
    "src": "62685db09edd4be35a6bfefc07663fcadb28a40391cef1a05c870abb02ad3750",
@@ -932,6 +1040,24 @@
      "url": "Keys-Wasted-Piano.r1/Keys/Wasted%20-%20Piano.json",
      "sha256": "c9f3b893d119e1abd000ee436e8b208cce755d078dc98b8286103c93f351f58c",
      "size": 49066
+    }
+   ]
+  },
+  {
+   "id": "Keys/Where Ya At - Piano Keys",
+   "rev": 1,
+   "src": "056d1229c677e9a8c1f03a4e205d0dc9721505e27ce5bebb378d7faeb7e30276",
+   "pack": {
+    "url": "Keys-Where-Ya-At-Piano-Keys.r1.fspack",
+    "sha256": "4116686aa2899ff5963cb5f0837f10077b1b0db506049bbd9df4cc50df92719f",
+    "size": 38644901
+   },
+   "presets": [
+    {
+     "path": "Keys/Where Ya At - Piano Keys.json",
+     "url": "Keys-Where-Ya-At-Piano-Keys.r1/Keys/Where%20Ya%20At%20-%20Piano%20Keys.json",
+     "sha256": "4f98ca0a9d36fa072206ed05aa9315629c5e2685813ae1902848a45c1eae5026",
+     "size": 42271
     }
    ]
   },
@@ -1770,6 +1896,24 @@
    ]
   },
   {
+   "id": "Pads/Goosebumps - Chords",
+   "rev": 1,
+   "src": "b078cfb24fd42b22caf492e0f173d0d59e8534b1bdf78e7759447d619d2466ad",
+   "pack": {
+    "url": "Pads-Goosebumps-Chords.r1.fspack",
+    "sha256": "c6173f50eec80bee9be4943fd0758779cf1ddef408919d96316a29624a9f8bcb",
+    "size": 43083680
+   },
+   "presets": [
+    {
+     "path": "Pads/Goosebumps - Chords.json",
+     "url": "Pads-Goosebumps-Chords.r1/Pads/Goosebumps%20-%20Chords.json",
+     "sha256": "e500a662dec83743b175e36477eb1dab0bf8592917d59d34cc9699971de2e916",
+     "size": 42263
+    }
+   ]
+  },
+  {
    "id": "Pads/It's Me - SYN Retro Atmos",
    "rev": 1,
    "src": "d83ddb8d316b8c152ce58638c2a4772dbaa99fc40b15ca0c28e6b861f57006a4",
@@ -1911,6 +2055,24 @@
      "url": "Plucks-Gimme-More-Pluck.r1/Plucks/Gimme%20More%20-%20Pluck.json",
      "sha256": "2aedd3221955eb6da2c8a1095ddd22f0bd57224ae7885fafcf9e95c6461acb2e",
      "size": 49087
+    }
+   ]
+  },
+  {
+   "id": "Plucks/Goosebumps - Pluck",
+   "rev": 1,
+   "src": "2f45c4bdc517020b880626d79fc025cc5df381450b04b5cd7c9221fc96b1b165",
+   "pack": {
+    "url": "Plucks-Goosebumps-Pluck.r1.fspack",
+    "sha256": "364c4aeb8e2c3d14206748747601dff4d9efa5c35e624e9ffd22f7fa403f4933",
+    "size": 9085843
+   },
+   "presets": [
+    {
+     "path": "Plucks/Goosebumps - Pluck.json",
+     "url": "Plucks-Goosebumps-Pluck.r1/Plucks/Goosebumps%20-%20Pluck.json",
+     "sha256": "29b9f206557dba1665d5f88eabead42224393500c66a6ffd284eaf0e693cd2f6",
+     "size": 42248
     }
    ]
   },
@@ -2071,6 +2233,24 @@
    ]
   },
   {
+   "id": "Plucks/Where Ya At - Pluck",
+   "rev": 1,
+   "src": "fb4122faf3fc39f6e07209cffa42c177efeea668a871acb66f6228c249d95710",
+   "pack": {
+    "url": "Plucks-Where-Ya-At-Pluck.r1.fspack",
+    "sha256": "b13df6a38bd99c2d9944b8f805ff137577c8a04684030c12f5271181b8917166",
+    "size": 7717388
+   },
+   "presets": [
+    {
+     "path": "Plucks/Where Ya At - Pluck.json",
+     "url": "Plucks-Where-Ya-At-Pluck.r1/Plucks/Where%20Ya%20At%20-%20Pluck.json",
+     "sha256": "6082b92762b151b0001b6325755289a1eef5ddddb0b61e7fee71d1dc2f749d0d",
+     "size": 42257
+    }
+   ]
+  },
+  {
    "id": "Strings/It's Me - ST Highline",
    "rev": 1,
    "src": "c93c0ff7e70478d8838d318dce71425ebbbaa63d9a9da454986f8f67fcbac8e2",
@@ -2210,6 +2390,24 @@
      "url": "Synths-Feeling-Synth-One-Shot.r1/Synths/Feeling%20-%20Synth.json",
      "sha256": "1e9d43cb0b4f41f83447109267848b4907436ac9e3239528806c4a64ebd13520",
      "size": 49091
+    }
+   ]
+  },
+  {
+   "id": "Synths/Goosebumps - Ring",
+   "rev": 1,
+   "src": "1f466b32b5c59f792a54de5621b3ec1e3af329406894a4e03e48fdc95d8f8747",
+   "pack": {
+    "url": "Synths-Goosebumps-Ring.r1.fspack",
+    "sha256": "9fb3e5a912409eeb60841ba3c64559686062573e971f94cb294e551176f6b418",
+    "size": 19281365
+   },
+   "presets": [
+    {
+     "path": "Synths/Goosebumps - Ring.json",
+     "url": "Synths-Goosebumps-Ring.r1/Synths/Goosebumps%20-%20Ring.json",
+     "sha256": "25b880769e0c99cdbf065a81558a4856185e4ae10d5c2f731c3022f9e1a8245d",
+     "size": 42261
     }
    ]
   },
@@ -2722,150 +2920,6 @@
      "url": "Vocals-It-s-Me-VO-Loyal-Crowd.r1/Vocals/It%27s%20Me%20-%20CHOIR%202.json",
      "sha256": "7e46675a427e86b442f87086845a0bc6afb52b4442224780237405e3058f16a8",
      "size": 49089
-    }
-   ]
-  },
-  {
-   "id": "Bells/Yosemite - Glass Bell",
-   "rev": 2,
-   "src": "0a0de9a540ec4ba272fe496a91825721c7c2f373db03d54175b1b2a47a39a316",
-   "pack": {
-    "url": "Bells-Yosemite-Glass-Bell.r2.fspack",
-    "sha256": "9a8bdd303e61c3e6c6b635351c0e83b9fcdd417610736269dd878db76c3d0e0e",
-    "size": 935013
-   },
-   "presets": [
-    {
-     "path": "Bells/Yosemite - Glass Bell.json",
-     "url": "Bells-Yosemite-Glass-Bell.r2/Bells/Yosemite%20-%20Glass%20Bell.json",
-     "sha256": "b2c448ffb8c6436a11e7f9a5c7696e30a0330063acd9cf9b578e22a92b90393e",
-     "size": 42279
-    }
-   ]
-  },
-  {
-   "id": "Flutes/Stargazing - Flute",
-   "rev": 1,
-   "src": "5092ad3bc9fcbc77a8e482fe4c386b963308e57304a357c9f20d8650d42bd63a",
-   "pack": {
-    "url": "Flutes-Stargazing-Flute.r1.fspack",
-    "sha256": "f6142bb280aa9b4d39703180e4e1ecc28ccb7b630d1161b2d5295379f8d5735e",
-    "size": 38952190
-   },
-   "presets": [
-    {
-     "path": "Flutes/Stargazing - Flute.json",
-     "url": "Flutes-Stargazing-Flute.r1/Flutes/Stargazing%20-%20Flute.json",
-     "sha256": "d1957bd720e4718cb882faddc8d206b2bac3503171b4064608537a8d47170cf6",
-     "size": 49119
-    }
-   ]
-  },
-  {
-   "id": "Flutes/Yosemite - Cane Flute",
-   "rev": 2,
-   "src": "89e393209b5db8f37a6f2ad51214b910eed7dd00c497263253f92c9ce07accf6",
-   "pack": {
-    "url": "Flutes-Yosemite-Cane-Flute.r2.fspack",
-    "sha256": "0e2e74313845003dd7243845006c2ad3e0a5119ebd4b4fd610ae4b13932f0040",
-    "size": 977633
-   },
-   "presets": [
-    {
-     "path": "Flutes/Yosemite - Cane Flute.json",
-     "url": "Flutes-Yosemite-Cane-Flute.r2/Flutes/Yosemite%20-%20Cane%20Flute.json",
-     "sha256": "68fc412251e655da66c6cd5f247b7da5073719235f7781d7b764e96f983e2546",
-     "size": 42280
-    }
-   ]
-  },
-  {
-   "id": "Guitars/Yosemite - Cedar Guitar",
-   "rev": 2,
-   "src": "2514cba44140c66ac544f97c62c73e35345f4b010ddee97fe76c4f1456e1f33d",
-   "pack": {
-    "url": "Guitars-Yosemite-Cedar-Guitar.r2.fspack",
-    "sha256": "b4c54127d72a31eac07b8b4732b774a69fe3d13ea32c46cc37681c5900e853a4",
-    "size": 67190956
-   },
-   "presets": [
-    {
-     "path": "Guitars/Yosemite - Cedar Guitar.json",
-     "url": "Guitars-Yosemite-Cedar-Guitar.r2/Guitars/Yosemite%20-%20Cedar%20Guitar.json",
-     "sha256": "77afb33622472b6c35496d83d18339372e2c103228c85a381d22a3d4a6036984",
-     "size": 42302
-    }
-   ]
-  },
-  {
-   "id": "Guitars/Yosemite - Steel Guitar",
-   "rev": 2,
-   "src": "38a9d09e7cdb38859c010c3df22e3f4f43482370fc8ee038e2c759f38b9357db",
-   "pack": {
-    "url": "Guitars-Yosemite-Steel-Guitar.r2.fspack",
-    "sha256": "a82b54910689207a8c1b97c254e87f6601daf3873e35a6b3f23348e8f9494420",
-    "size": 60713907
-   },
-   "presets": [
-    {
-     "path": "Guitars/Yosemite - Steel Guitar.json",
-     "url": "Guitars-Yosemite-Steel-Guitar.r2/Guitars/Yosemite%20-%20Steel%20Guitar.json",
-     "sha256": "7669460e020fc6dea89c026ce430d09736e7ee214fdf99fdf8c7b2703d5473dc",
-     "size": 42303
-    }
-   ]
-  },
-  {
-   "id": "Keys/Stargazing - Key",
-   "rev": 1,
-   "src": "91db2d8512f041dbae0007055bd7b5444846b3185682388570d57d7bb7a72551",
-   "pack": {
-    "url": "Keys-Stargazing-Key.r1.fspack",
-    "sha256": "851e1cb07de2077559a595ad7cfc2c1d09594e0880b35a8d64175620ea254ff6",
-    "size": 42795616
-   },
-   "presets": [
-    {
-     "path": "Keys/Stargazing - Key.json",
-     "url": "Keys-Stargazing-Key.r1/Keys/Stargazing%20-%20Key.json",
-     "sha256": "52655232730701bb654c3bf9a2acd0a3d8be52a7f305df1c98e7c1cb8d14a353",
-     "size": 49108
-    }
-   ]
-  },
-  {
-   "id": "Keys/Where Ya At - Piano Keys",
-   "rev": 1,
-   "src": "056d1229c677e9a8c1f03a4e205d0dc9721505e27ce5bebb378d7faeb7e30276",
-   "pack": {
-    "url": "Keys-Where-Ya-At-Piano-Keys.r1.fspack",
-    "sha256": "4116686aa2899ff5963cb5f0837f10077b1b0db506049bbd9df4cc50df92719f",
-    "size": 38644901
-   },
-   "presets": [
-    {
-     "path": "Keys/Where Ya At - Piano Keys.json",
-     "url": "Keys-Where-Ya-At-Piano-Keys.r1/Keys/Where%20Ya%20At%20-%20Piano%20Keys.json",
-     "sha256": "4f98ca0a9d36fa072206ed05aa9315629c5e2685813ae1902848a45c1eae5026",
-     "size": 42271
-    }
-   ]
-  },
-  {
-   "id": "Plucks/Where Ya At - Pluck",
-   "rev": 1,
-   "src": "fb4122faf3fc39f6e07209cffa42c177efeea668a871acb66f6228c249d95710",
-   "pack": {
-    "url": "Plucks-Where-Ya-At-Pluck.r1.fspack",
-    "sha256": "b13df6a38bd99c2d9944b8f805ff137577c8a04684030c12f5271181b8917166",
-    "size": 7717388
-   },
-   "presets": [
-    {
-     "path": "Plucks/Where Ya At - Pluck.json",
-     "url": "Plucks-Where-Ya-At-Pluck.r1/Plucks/Where%20Ya%20At%20-%20Pluck.json",
-     "sha256": "6082b92762b151b0001b6325755289a1eef5ddddb0b61e7fee71d1dc2f749d0d",
-     "size": 42257
     }
    ]
   },
