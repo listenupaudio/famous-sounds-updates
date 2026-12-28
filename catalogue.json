@@ -3050,6 +3050,186 @@
    ]
   },
   {
+   "id": "Plucks/ASTROTHUNDER Pluck",
+   "rev": 1,
+   "src": "a1ead330a8f41862028b06d0fdaf80ec7a8e37feaaa3c10bdc6cc8a5b5298bc9",
+   "pack": {
+    "url": "Plucks-ASTROTHUNDER-Pluck.r1.fspack",
+    "sha256": "d5da28df4403173856709f36f9f04ff3144ce1ce54e3f7386596b60bb27c28b9",
+    "size": 35348942
+   },
+   "presets": [
+    {
+     "path": "Plucks/ASTROTHUNDER Pluck.json",
+     "url": "Plucks-ASTROTHUNDER-Pluck.r1/Plucks/ASTROTHUNDER%20Pluck.json",
+     "sha256": "2c2e44fbd5f45d5db7ea6a72defa78d5e47c6b4529b084e26fd8da6dfb6e2c88",
+     "size": 42305
+    }
+   ]
+  },
+  {
+   "id": "Pads/ASTROTHUNDER Chords",
+   "rev": 1,
+   "src": "b7e555112ce04fa2856a68b569f1f69aecc5f6ebf2dfdbbfdfe19d6964e3a6ed",
+   "pack": {
+    "url": "Pads-ASTROTHUNDER-Chords.r1.fspack",
+    "sha256": "a3033dcf697a00c520046fbf242c2caf6da420eecb169eb72ed0f5c3d3d3a2e5",
+    "size": 93336006
+   },
+   "presets": [
+    {
+     "path": "Pads/ASTROTHUNDER Chords.json",
+     "url": "Pads-ASTROTHUNDER-Chords.r1/Pads/ASTROTHUNDER%20Chords.json",
+     "sha256": "9013346e58254320b3c45539777967a21d7a573c493989b4febfa25cb04974cf",
+     "size": 42276
+    }
+   ]
+  },
+  {
+   "id": "Bass/ASTROTHUNDER Bass",
+   "rev": 1,
+   "src": "5cd7598171620b4d5b2503195b0ddedc74e069404d0b37ff8068e68792b0775f",
+   "pack": {
+    "url": "Bass-ASTROTHUNDER-Bass.r1.fspack",
+    "sha256": "1b56a86bd75c8d78574624c1196a7b1ed35f8782cf3ab68eb972a79b40396e16",
+    "size": 93471785
+   },
+   "presets": [
+    {
+     "path": "Bass/ASTROTHUNDER Bass.json",
+     "url": "Bass-ASTROTHUNDER-Bass.r1/Bass/ASTROTHUNDER%20Bass.json",
+     "sha256": "a80bdbfaae71a411dad6ea9384474a99e2470813d19f3f3a6ab7a320e3890a3d",
+     "size": 42310
+    }
+   ]
+  },
+  {
+   "id": "Leads/ASTROTHUNDER Lead",
+   "rev": 1,
+   "src": "9566575ec9546b2bb05943c06c93e60c56edc6690434abeb38a23ca3421c67b5",
+   "pack": {
+    "url": "Leads-ASTROTHUNDER-Lead.r1.fspack",
+    "sha256": "be98a583703052c34e412c6e606f259a9c4da2ec3c34fec2bffe7f3e7c0a075d",
+    "size": 34407696
+   },
+   "presets": [
+    {
+     "path": "Leads/ASTROTHUNDER Lead.json",
+     "url": "Leads-ASTROTHUNDER-Lead.r1/Leads/ASTROTHUNDER%20Lead.json",
+     "sha256": "b774dc896ee4e2de6c03be665a5a3a73edb105db79077908854996128089b5b3",
+     "size": 42281
+    }
+   ]
+  },
+  {
+   "id": "Guitars/Party Monster Guitar",
+   "rev": 1,
+   "src": "d46682a067f05549c66327d36c4a8f8c8a8c6ae987b7a255f9e7bc6749b13e6b",
+   "pack": {
+    "url": "Guitars-Party-Monster-Guitar.r1.fspack",
+    "sha256": "2c9b1f1470524c74423afd81315fa6329728b7cd7ee7b3cf7f9fb7eb956ca796",
+    "size": 67542538
+   },
+   "presets": [
+    {
+     "path": "Guitars/Party Monster Guitar.json",
+     "url": "Guitars-Party-Monster-Guitar.r1/Guitars/Party%20Monster%20Guitar.json",
+     "sha256": "675da3ff3bfc1dc9f3046c562eb5a79f60dd8bc375d66509a37137e7b2f1117c",
+     "size": 42306
+    }
+   ]
+  },
+  {
+   "id": "Pads/Party Monster Pad",
+   "rev": 1,
+   "src": "9347e4c4b435efcb420557e41b6005facf281573052b32dcebfe3bd7e10669d5",
+   "pack": {
+    "url": "Pads-Party-Monster-Pad.r1.fspack",
+    "sha256": "6fec332198c6b13808a0de9663220eb6cdbd206cf0e3d0ccef5804d98ba6d912",
+    "size": 68484103
+   },
+   "presets": [
+    {
+     "path": "Pads/Party Monster Pad.json",
+     "url": "Pads-Party-Monster-Pad.r1/Pads/Party%20Monster%20Pad.json",
+     "sha256": "5c251f85cfd10f22e2f7559255026a5f8ddcdfb4d1332a5a0be6183b5d67b66d",
+     "size": 42281
+    }
+   ]
+  },
+  {
+   "id": "Leads/Party Monster Lead",
+   "rev": 1,
+   "src": "5ea4eec7ac91cc79bc5e642b53e43909cd73c01ac5c799c0f8392ea82ab3212b",
+   "pack": {
+    "url": "Leads-Party-Monster-Lead.r1.fspack",
+    "sha256": "7ed0c521f46e37b0f158da7d7823953e75a63ccf01525f6dcfd8cf2598caef92",
+    "size": 41348507
+   },
+   "presets": [
+    {
+     "path": "Leads/Party Monster Lead.json",
+     "url": "Leads-Party-Monster-Lead.r1/Leads/Party%20Monster%20Lead.json",
+     "sha256": "2cde568299a686fe2e9dabc7b771d025ab3e71fc488297576ff96dfe1a805c58",
+     "size": 42254
+    }
+   ]
+  },
+  {
+   "id": "Pads/Hurt You Pad A",
+   "rev": 1,
+   "src": "346380502dda36bfdb21fbbbfab080f6e8bcd6a1588b7b0a0eb8137e00ba981d",
+   "pack": {
+    "url": "Pads-Hurt-You-Pad-A.r1.fspack",
+    "sha256": "fc8b14e706aa2387db18440989b7a38ce0a374771343f23c8dbf7686cf337d5f",
+    "size": 65728442
+   },
+   "presets": [
+    {
+     "path": "Pads/Hurt You Pad A.json",
+     "url": "Pads-Hurt-You-Pad-A.r1/Pads/Hurt%20You%20Pad%20A.json",
+     "sha256": "08f4f272ceec08b08c3ad61e550dcd07a5e2ef72f44259ee92e10c0980164e4c",
+     "size": 42277
+    }
+   ]
+  },
+  {
+   "id": "Pads/Hurt You Pad",
+   "rev": 1,
+   "src": "d0e352a4d339379167516b1e8cfaed37d813c72a7becbfbe86ffeb5309973f00",
+   "pack": {
+    "url": "Pads-Hurt-You-Pad.r1.fspack",
+    "sha256": "4a53ae0d28989c54bf5761ee7d7d5bad4e34cb14ac9a68b3a1bbdcf3c66d9541",
+    "size": 51672776
+   },
+   "presets": [
+    {
+     "path": "Pads/Hurt You Pad.json",
+     "url": "Pads-Hurt-You-Pad.r1/Pads/Hurt%20You%20Pad.json",
+     "sha256": "a7535ce19e8d861db2dec5e27099467149609da3728ec9a8eeab24b18c2af87e",
+     "size": 42257
+    }
+   ]
+  },
+  {
+   "id": "Bass/Hurt You Bass",
+   "rev": 1,
+   "src": "73961fc4747b759616e566ca2528528834a62660d92987b9a83eb1937d2d43d1",
+   "pack": {
+    "url": "Bass-Hurt-You-Bass.r1.fspack",
+    "sha256": "2b5252e12dee723111a0ac789743a7378df6b5c269a84618c662f1cac0acd31e",
+    "size": 94803827
+   },
+   "presets": [
+    {
+     "path": "Bass/Hurt You Bass.json",
+     "url": "Bass-Hurt-You-Bass.r1/Bass/Hurt%20You%20Bass.json",
+     "sha256": "f973be516300d5d8b56a35a42e89ef538b9dbd4a8973e23155371376e73065e5",
+     "size": 32023
+    }
+   ]
+  },
+  {
    "id": "_replaced",
    "rev": 1,
    "src": "941244f4a3a0b061192abbba3e9cd830063afc538650d89b28ad4740728e8b52",
