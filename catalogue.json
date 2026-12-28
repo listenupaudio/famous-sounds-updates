@@ -2978,6 +2978,78 @@
    ]
   },
   {
+   "id": "Bass/House of Balloons Bass",
+   "rev": 1,
+   "src": "99c87af52c614e3eb1e0289b8b0324c06f35b02c2f108b13150656d29e39f354",
+   "pack": {
+    "url": "Bass-House-of-Balloons-Bass.r1.fspack",
+    "sha256": "49662779427441af5abb1585d9d401059402c33d1d3d8744728d1dd424640e8d",
+    "size": 91775046
+   },
+   "presets": [
+    {
+     "path": "Bass/House of Balloons Bass.json",
+     "url": "Bass-House-of-Balloons-Bass.r1/Bass/House%20of%20Balloons%20Bass.json",
+     "sha256": "d0ffb70418cb814ecf58205f75509b57d6b30d40649385ab4ddc9ea29639fb05",
+     "size": 32041
+    }
+   ]
+  },
+  {
+   "id": "Keys/House of Balloons Pick",
+   "rev": 1,
+   "src": "e58346a1d5a98bd00439814b0b950234bd47686f43ba214bfe3d8206bd5c7c96",
+   "pack": {
+    "url": "Keys-House-of-Balloons-Pick.r1.fspack",
+    "sha256": "692a7606883636e7ab9497a6125d76ebbb78162244f4b3dbc5300a57a6dba42e",
+    "size": 34219415
+   },
+   "presets": [
+    {
+     "path": "Keys/House of Balloons Pick.json",
+     "url": "Keys-House-of-Balloons-Pick.r1/Keys/House%20of%20Balloons%20Pick.json",
+     "sha256": "97ce307a04020e472b583641d9e654070a322ae2162e00581951d94abd5ac914",
+     "size": 42307
+    }
+   ]
+  },
+  {
+   "id": "Leads/House of Balloons Lead",
+   "rev": 1,
+   "src": "b42699335e923a357d7d0a657fb3a199f28303909e45454044b3809d568d3516",
+   "pack": {
+    "url": "Leads-House-of-Balloons-Lead.r1.fspack",
+    "sha256": "4eac3ba466dd7afb48edcdcda1290e9b6eb2edf2c4b9a3d8a21dc5c09f1bdd19",
+    "size": 36120504
+   },
+   "presets": [
+    {
+     "path": "Leads/House of Balloons Lead.json",
+     "url": "Leads-House-of-Balloons-Lead.r1/Leads/House%20of%20Balloons%20Lead.json",
+     "sha256": "8948288a2badc80c5a83ae2ae5f4a357cc26969a298c2144351be4858c7c0343",
+     "size": 42309
+    }
+   ]
+  },
+  {
+   "id": "Pads/House of Balloons Strings",
+   "rev": 1,
+   "src": "d82c1cccd30b512b95402d7ac5f4a835f8bb81481c2dcc7f4ca076aaee7fc330",
+   "pack": {
+    "url": "Pads-House-of-Balloons-Strings.r1.fspack",
+    "sha256": "8f62194b62fe6e1ae38d0867c8742ed6631157b8d6977de06b59fc16f5c53231",
+    "size": 16208974
+   },
+   "presets": [
+    {
+     "path": "Pads/House of Balloons Strings.json",
+     "url": "Pads-House-of-Balloons-Strings.r1/Pads/House%20of%20Balloons%20Strings.json",
+     "sha256": "6c3aec0ffc7b936c772c59dfb0154e098341364689e0f828a1bbed05ce285237",
+     "size": 42304
+    }
+   ]
+  },
+  {
    "id": "_replaced",
    "rev": 1,
    "src": "941244f4a3a0b061192abbba3e9cd830063afc538650d89b28ad4740728e8b52",
