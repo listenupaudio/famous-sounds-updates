@@ -1,0 +1,45 @@
+{
+ "name": "Through the Late Night Bass",
+ "version": 1,
+ "format": "verdant-preset",
+ "artist": "TRAVIS SCOTT",
+ "macroNames": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "lfoTables": [],
+ "lfoEdits": [],
+ "params": {
+  "ampA": 0,
+  "ampR": 36,
+  "ampS": 1,
+  "playVelAmp": 0.64,
+  "playLevel": -8.03,
+  "outputGain": 0,
+  "playLoop": 1,
+  "playTrigger": 0,
+  "voiceMode": 0,
+  "voiceSpread": 0,
+  "fx1Enable": 0,
+  "fx2Enable": 0,
+  "fx3Enable": 0,
+  "fx4Enable": 0,
+  "fx5Enable": 0,
+  "fx6Enable": 0,
+  "fx7Enable": 0,
+  "fx8Enable": 0,
+  "bendUp": 12,
+  "bendDown": 12
+ },
+ "sound": {
+  "name": "Through the Late Night Bass",
+  "category": "Bass",
+  "folder": "Bass/Through the Late Night Bass"
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "name": "Through the Late Night Flute",
+ "version": 1,
+ "format": "verdant-preset",
+ "artist": "TRAVIS SCOTT",
+ "macroNames": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "lfoTables": [],
+ "lfoEdits": [],
+ "params": {
+  "ampA": 0,
+  "ampR": 230,
+  "ampS": 1,
+  "playVelAmp": 0.64,
+  "playLevel": -0.7,
+  "outputGain": 0,
+  "playLoop": 1,
+  "playTrigger": 0,
+  "voiceMode": 0,
+  "voiceSpread": 0,
+  "fx1Enable": 1.0,
+  "fx2Enable": 0,
+  "fx3Enable": 0,
+  "fx4Enable": 0,
+  "fx5Enable": 0,
+  "fx6Enable": 0,
+  "fx7Enable": 0,
+  "fx8Enable": 0,
+  "bendUp": 12,
+  "bendDown": 12,
+  "fx1Type": 48.0,
+  "fx1Mix": 1.0,
+  "fx1P4": 0.0,
+  "fx1P7": 0.975,
+  "fx1P2": 0.58,
+  "fx1P8": 0.0,
+  "fx1P5": 0.0
+ },
+ "sound": {
+  "name": "Through the Late Night Flute",
+  "category": "Leads",
+  "folder": "Leads/Through the Late Night Flute"
+ }
+}
